@@ -1,0 +1,899 @@
+{
+ "version": "0.4",
+ "title": "Nuestro equipo de psicólogas en Zaragoza",
+ "type": "page",
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer",
+  "background_background": "classic",
+  "background_color": "#FBF6F2"
+ },
+ "content": [
+  {
+   "id": "8aa4248",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FBF6F2",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "0",
+     "bottom": "100",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "75",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "44",
+     "right": "16",
+     "bottom": "55",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "8857f9a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5b0ee76",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<span height=\"8\" style=\"display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none\" valign=\"middle\" width=\"8\"></span>Nuestro equipo",
+        "text_color": "#5E514D",
+        "typography_typography": "custom",
+        "typography_font_family": "Figtree",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.18,
+         "sizes": []
+        },
+        "align": "center"
+       },
+       "elements": []
+      },
+      {
+       "id": "c59db91",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Diferentes especialidades, una misma forma de acompañarte<span style=\"color:#ED5B4D\">.</span>",
+        "header_size": "h1",
+        "title_color": "#3A2F2C",
+        "typography_typography": "custom",
+        "typography_font_family": "Playfair Display",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "align": "center"
+       },
+       "elements": []
+      },
+      {
+       "id": "3908f22",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Sabemos que elegir psicóloga es una decisión importante. No solo buscas formación y experiencia, sino también a una persona con la que sentirte cómoda, escuchada y comprendida.</p>",
+        "text_color": "#3A2F2C",
+        "typography_typography": "custom",
+        "typography_font_family": "Playfair Display",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "align": "center"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2eddbb",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FFFFFF",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "0",
+     "bottom": "110",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "82",
+     "right": "20",
+     "bottom": "82",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "61",
+     "right": "16",
+     "bottom": "61",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "5464ecc",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "c770242",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Somos un equipo de cuatro psicólogas con diferentes especialidades y enfoques. Compartimos una manera de trabajar cercana, respetuosa y adaptada a cada persona. Queremos ayudarte a encontrar a la profesional que mejor encaje contigo.</p>",
+        "text_color": "#5E514D",
+        "typography_typography": "custom",
+        "typography_font_family": "Figtree",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "80b0c08",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<style>@media(max-width:1024px) and (min-width:681px){.ar-g3{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:680px){.ar-g3{grid-template-columns:1fr!important}}</style><div class=\"ar-g3\" style=\"display:grid;grid-template-columns:repeat(4, 1fr);gap:22px;margin-top:48px\">\n<article style=\"min-width:0\"><a href=\"/andrea-royo/\" style='color:inherit;text-decoration:none;display:block;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'><img alt=\"Andrea Royo, psicóloga\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/12/andrea-royo-psicologa-sanitaria-despacho.jpg\" style=\"display:block;max-width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#FACECA;object-position:30% 82%\" width=\"100%\"/><h3 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.01em;text-wrap:balance;font-size:24px;line-height:1.25;overflow-wrap:break-word;margin-top:16px'>Andrea Royo</h3>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;letter-spacing:0.16em;text-transform:uppercase;color:#ED5B4D;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Trauma, autoestima, pareja y sexología</p>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;color:#5E514D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Terapia individual y de pareja · Online y presencial en Zaragoza</p>\n<span style='display:inline-block;margin-top:10px;font-size:16px;font-weight:600;color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Conoce a Andrea →</span></a></article><article style=\"min-width:0\"><a href=\"/olga-torres/\" style='color:inherit;text-decoration:none;display:block;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'><img alt=\"Olga Torres, psicóloga\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/08/Olga-768x768.jpeg\" style=\"display:block;max-width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#FACECA;object-position:50% 30%\" width=\"100%\"/><h3 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.01em;text-wrap:balance;font-size:24px;line-height:1.25;overflow-wrap:break-word;margin-top:16px'>Olga Torres</h3>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;letter-spacing:0.16em;text-transform:uppercase;color:#ED5B4D;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Sexología, pareja, trauma y EMDR</p>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;color:#5E514D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Terapia individual y de pareja · Online</p>\n<span style='display:inline-block;margin-top:10px;font-size:16px;font-weight:600;color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Conoce a Olga →</span></a></article><article style=\"min-width:0\"><a href=\"/elena-llopico/\" style='color:inherit;text-decoration:none;display:block;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'><img alt=\"Elena Llopico, psicóloga\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/08/Elena.png\" style=\"display:block;max-width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#FACECA;object-position:50% 30%\" width=\"100%\"/><h3 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.01em;text-wrap:balance;font-size:24px;line-height:1.25;overflow-wrap:break-word;margin-top:16px'>Elena Llopico</h3>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;letter-spacing:0.16em;text-transform:uppercase;color:#ED5B4D;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>TOC, fobias, ansiedad y duelo</p>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;color:#5E514D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Terapia individual · Online</p>\n<span style='display:inline-block;margin-top:10px;font-size:16px;font-weight:600;color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Conoce a Elena →</span></a></article><article style=\"min-width:0\"><a href=\"/nerea-rascado/\" style='color:inherit;text-decoration:none;display:block;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'><img alt=\"Nerea Rascado, psicóloga\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/08/Nerea-768x768.jpeg\" style=\"display:block;max-width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#FACECA;object-position:50% 30%\" width=\"100%\"/><h3 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.01em;text-wrap:balance;font-size:24px;line-height:1.25;overflow-wrap:break-word;margin-top:16px'>Nerea Rascado</h3>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;letter-spacing:0.16em;text-transform:uppercase;color:#ED5B4D;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Duelo, depresión y dificultades emocionales</p>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;margin-top:6px;color:#5E514D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Terapia individual · Online y presencial en Zaragoza</p>\n<span style='display:inline-block;margin-top:10px;font-size:16px;font-weight:600;color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>Conoce a Nerea →</span></a></article>\n</div>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "076b3e3",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FACECA",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "0",
+     "bottom": "110",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "82",
+     "right": "20",
+     "bottom": "82",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "61",
+     "right": "16",
+     "bottom": "61",
+     "left": "16",
+     "isLinked": false
+    },
+    "_element_id": "contacto"
+   },
+   "elements": [
+    {
+     "id": "bb2313f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5b06258",
+       "elType": "section",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#FBF6F2",
+        "structure": "20",
+        "content_width": {
+         "unit": "px",
+         "size": 1180,
+         "sizes": []
+        },
+        "gap": "extended",
+        "content_position": "top",
+        "padding": {
+         "unit": "px",
+         "top": "64",
+         "right": "64",
+         "bottom": "64",
+         "left": "64",
+         "isLinked": false
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "48",
+         "right": "20",
+         "bottom": "48",
+         "left": "20",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "35",
+         "right": "16",
+         "bottom": "35",
+         "left": "16",
+         "isLinked": false
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "ce5b2a9",
+         "elType": "column",
+         "settings": {
+          "_column_size": 50,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "3919424",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<span height=\"8\" style=\"display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none\" valign=\"middle\" width=\"8\"></span>Cuéntanos qué necesitas",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.18,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "9cfc865",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Te ayudamos a elegir<span style=\"color:#ED5B4D\">.</span>",
+            "header_size": "h2",
+            "title_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 48,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 38,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.15,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "cfbf336",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Cuéntanos qué te pasa y, desde la coordinación del equipo, te orientamos hacia la psicóloga que mejor encaja contigo.</p>",
+            "text_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 24,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "c9d488b",
+           "elType": "widget",
+           "widgetType": "html",
+           "settings": {
+            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
+           },
+           "elements": []
+          },
+          {
+           "id": "fc241d0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><svg aria-hidden=\"true\" height=\"26\" viewbox=\"0 0 48 48\" width=\"26\"><g fill=\"none\" stroke=\"#2B7FA6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\"><rect height=\"14\" rx=\"3\" width=\"20\" x=\"14\" y=\"22\"></rect><path d=\"M18 22v-4a6 6 0 0112 0v4\"></path></g><circle cx=\"24\" cy=\"29\" fill=\"#ED5B4D\" r=\"2\"></circle></svg>Sin compromiso. Si no somos la opción adecuada para ti, te orientamos hacia otra profesional.</p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "c2216b0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><span style=\"background:#FACECA;padding:2px 14px;border-radius:8px;color:#3A2F2C\">¿Prefieres llamar o escribir?</span></p>",
+            "text_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "da45e18",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a data-conv=\"llamada\" href=\"tel:+34614151736\" style=\"color:#3A2F2C;text-decoration:none\">614 151 736</a></p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "31f5170",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a data-conv=\"whatsapp\" href=\"https://wa.me/34614151736?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20terapia\" style=\"color:#3A2F2C;font-weight:600;text-decoration:none;border-bottom:1.5px solid #ED5B4D\">Escríbenos por WhatsApp</a></p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "8483f8b",
+         "elType": "column",
+         "settings": {
+          "_column_size": 50,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "332dd33",
+           "elType": "widget",
+           "widgetType": "form",
+           "settings": {
+            "form_name": "Contacto · equipo",
+            "form_fields": [
+             {
+              "custom_id": "nombre",
+              "field_type": "text",
+              "field_label": "Nombre",
+              "required": "true",
+              "width": "50",
+              "_id": "3d4882a",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "telefono",
+              "field_type": "tel",
+              "field_label": "Teléfono",
+              "required": "true",
+              "width": "50",
+              "_id": "d17e449",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "modalidad",
+              "field_type": "select",
+              "field_label": "Modalidad",
+              "field_options": "Presencial en Zaragoza\nOnline\nAún no lo sé",
+              "width": "50",
+              "_id": "6693403",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "franja",
+              "field_type": "select",
+              "field_label": "¿Cuándo prefieres la llamada?",
+              "field_options": "Mañanas\nTardes\nMe da igual",
+              "width": "50",
+              "_id": "bd68516",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "motivo",
+              "field_type": "textarea",
+              "field_label": "Cuéntanos en una frase qué te trae (opcional)",
+              "rows": "3",
+              "width": "100",
+              "_id": "cda6c6f",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "privacidad",
+              "field_type": "acceptance",
+              "field_label": "",
+              "required": "true",
+              "width": "100",
+              "acceptance_text": "He leído y acepto la <a href=\"/politica-privacidad/\">política de privacidad</a>.",
+              "_id": "3a0b996",
+              "placeholder": ""
+             }
+            ],
+            "input_size": "md",
+            "show_labels": "yes",
+            "mark_required": "",
+            "button_text": "Quiero mi llamada gratuita",
+            "button_size": "md",
+            "button_width": "100",
+            "submit_actions": [
+             "email",
+             "redirect"
+            ],
+            "email_to": "psico.andrearoyo@gmail.com",
+            "email_subject": "Nueva solicitud desde la web (equipo)",
+            "redirect_to": "/gracias/",
+            "success_message": "Recibido. Te llamaremos en menos de 24 horas laborables.",
+            "error_message": "No se ha podido enviar. Inténtalo de nuevo o llámanos al 614 151 736.",
+            "required_field_message": "Este campo es obligatorio.",
+            "label_color": "#3A2F2C",
+            "field_text_color": "#3A2F2C",
+            "field_background_color": "#FFFFFF",
+            "field_border_color": "#EBC9C3",
+            "field_border_radius": {
+             "unit": "px",
+             "top": "14",
+             "right": "14",
+             "bottom": "14",
+             "left": "14",
+             "isLinked": true
+            },
+            "button_background_color": "#F0857A",
+            "button_text_color": "#3A2F2C",
+            "button_background_hover_color": "#EC6F63",
+            "button_border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "label_typography_typography": "custom",
+            "label_typography_font_family": "Figtree",
+            "label_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "label_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "label_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "label_typography_font_weight": "500",
+            "label_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "field_typography_typography": "custom",
+            "field_typography_font_family": "Figtree",
+            "field_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "field_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "field_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "field_typography_font_weight": "400",
+            "field_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "button_typography_typography": "custom",
+            "button_typography_font_family": "Figtree",
+            "button_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "button_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "button_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "button_typography_font_weight": "600",
+            "button_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "button_typography_text_transform": "uppercase",
+            "button_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.12,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "7e26f36",
+           "elType": "widget",
+           "widgetType": "html",
+           "settings": {
+            "html": "<svg aria-hidden=\"true\" style=\"position:static;pointer-events:none;z-index:auto;opacity:0.8;width:130px;right:7%;bottom:34px;display:block;margin:24px auto 0\" viewbox=\"0 0 160 260\" width=\"150\"><defs><filter height=\"160%\" width=\"160%\" x=\"-30%\" y=\"-30%\"><feturbulence basefrequency=\".035\" numoctaves=\"3\" seed=\"7\" type=\"fractalNoise\"></feturbulence><fedisplacementmap in=\"SourceGraphic\" scale=\"28\"></fedisplacementmap><fegaussianblur stddeviation=\"1.6\"></fegaussianblur></filter></defs>\n<g filter=\"url(#acu)\" opacity=\".55\"><ellipse cx=\"82\" cy=\"78\" fill=\"#F4AFA9\" rx=\"62\" ry=\"54\"></ellipse><ellipse cx=\"66\" cy=\"96\" fill=\"#F7C3BE\" rx=\"38\" ry=\"30\"></ellipse></g>\n<g fill=\"none\" stroke=\"#3A2F2C\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\".9\">\n<path d=\"M30 60C24 40 40 26 56 32C62 18 84 14 94 26C108 18 128 28 126 46C138 52 134 66 126 70\"></path>\n<path d=\"M30 60C34 82 58 92 80 88C102 92 122 84 126 70\"></path>\n<path d=\"M42 64C56 73 104 73 118 62\"></path>\n<path d=\"M56 32C52 44 56 54 64 58M94 26C100 38 98 50 92 56\"></path>\n<ellipse cx=\"80\" cy=\"57\" rx=\"12\" ry=\"3.6\"></ellipse>\n<path d=\"M70 55l-3-8M74 54l-1.5-9M78 53.5l-.5-10M82 53.5l.5-10M86 54l1.5-9M90 55l3-8\"></path>\n<path d=\"M80 89C81 120 76 150 79 182S75 228 77 252\"></path>\n</g></svg>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ],
+       "isInner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ca44eb8",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FBF6F2",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "0",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "0",
+     "right": "16",
+     "bottom": "0",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "0726e25",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "fd56a92",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": [\"MedicalBusiness\", \"LocalBusiness\"], \"@id\": \"https://andrearoyopsicologia.com/#centro\", \"name\": \"Andrea Royo Psicología\", \"description\": \"Psicólogas en Zaragoza: terapia individual, terapia de pareja y sexología, presencial y online.\", \"url\": \"https://andrearoyopsicologia.com/\", \"image\": \"https://alejandrovera.github.io/andrea-royo-propuesta/img/andrea-royo-psicologa-zaragoza-consulta.jpg\", \"logo\": \"https://andrearoyopsicologia.com/wp-content/uploads/2026/02/logo-300x300.png\", \"telephone\": \"+34614151736\", \"email\": \"psico.andrearoyo@gmail.com\", \"priceRange\": \"65 €–90 €\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"Calle del Coso 98-100, 6ª planta, puerta 5\", \"postalCode\": \"50001\", \"addressLocality\": \"Zaragoza\", \"addressRegion\": \"Aragón\", \"addressCountry\": \"ES\"}, \"areaServed\": [\"Zaragoza\", \"España\"], \"founder\": {\"@id\": \"https://andrearoyopsicologia.com/#andrea\"}, \"sameAs\": [\"https://www.instagram.com/andrearoyopsicologia/\"]}, {\"@type\": \"Person\", \"name\": \"Andrea Royo Alejandre\", \"jobTitle\": \"Psicóloga General Sanitaria, sexóloga y terapeuta de pareja. Coordinadora del equipo.\", \"worksFor\": {\"@id\": \"https://andrearoyopsicologia.com/#centro\"}}, {\"@type\": \"Person\", \"name\": \"Olga Torres\", \"jobTitle\": \"Psicóloga especializada en sexología, terapia de pareja y EMDR.\", \"worksFor\": {\"@id\": \"https://andrearoyopsicologia.com/#centro\"}}, {\"@type\": \"Person\", \"name\": \"Elena Llopico\", \"jobTitle\": \"Psicóloga General Sanitaria especializada en TOC y fobias.\", \"worksFor\": {\"@id\": \"https://andrearoyopsicologia.com/#centro\"}}, {\"@type\": \"Person\", \"name\": \"Nerea Rascado\", \"jobTitle\": \"Psicóloga General Sanitaria especializada en duelo y dificultades emocionales.\", \"worksFor\": {\"@id\": \"https://andrearoyopsicologia.com/#centro\"}}]}</script>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
