@@ -48,8 +48,8 @@
      "id": "965132d",
      "elType": "column",
      "settings": {
-      "_column_size": 10,
-      "_inline_size": null,
+      "_column_size": 8,
+      "_inline_size": 8,
       "content_position": "middle"
      },
      "elements": [
@@ -83,8 +83,8 @@
      "id": "7d65213",
      "elType": "column",
      "settings": {
-      "_column_size": 25,
-      "_inline_size": null,
+      "_column_size": 16,
+      "_inline_size": 16,
       "content_position": "middle"
      },
      "elements": [
@@ -127,8 +127,8 @@
      "id": "000bb5f",
      "elType": "column",
      "settings": {
-      "_column_size": 45,
-      "_inline_size": null,
+      "_column_size": 58,
+      "_inline_size": 58,
       "content_position": "middle"
      },
      "elements": [
@@ -191,6 +191,16 @@
          "unit": "em",
          "size": 1.6,
          "sizes": []
+        },
+        "padding_horizontal_menu_item": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "menu_space_between": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
         }
        },
        "elements": []
@@ -201,8 +211,8 @@
      "id": "643ab9e",
      "elType": "column",
      "settings": {
-      "_column_size": 20,
-      "_inline_size": null,
+      "_column_size": 18,
+      "_inline_size": 18,
       "content_position": "middle"
      },
      "elements": [
@@ -213,7 +223,7 @@
        "settings": {
         "text": "Pedir cita",
         "link": {
-         "url": "#contacto",
+         "url": "///#contacto",
          "is_external": "",
          "nofollow": ""
         },

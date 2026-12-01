@@ -110,7 +110,7 @@ def html_w(code): return w("html", {"html": code})
 
 # ---------------- estructura ----------------
 def columna(widgets, size=100, align=None):
-    s = {"_column_size": size, "_inline_size": None}
+    s = {"_column_size": size, "_inline_size": None if size == 100 else size}
     if align: s["content_position"] = align
     return {"id": nid(), "elType": "column", "settings": s, "elements": widgets}
 
@@ -458,13 +458,14 @@ def cabecera(landing=False):
     menu = w("nav-menu", {"menu": "principal", "layout": "horizontal", "align_items": "right", "pointer": "underline",
                           "color_menu_item": C["carbon"], "pointer_color_menu_item_hover": C["amapola"], "color_menu_item_hover": C["carbon"],
                           "dropdown": "tablet", "toggle_color": C["carbon"], **tipo("menu_typography_", 16, SANS, "400"),
-                          **tipo("dropdown_typography_", 16, SANS, "400")})
+                          **tipo("dropdown_typography_", 16, SANS, "400"),
+                          "padding_horizontal_menu_item": px(12), "menu_space_between": px(4)})
     tel = texto('<p><a href="tel:+34614151736" style="color:#3A2F2C;font-weight:600;text-decoration:none">614 151 736</a></p>', 16, SANS, C["carbon"], "right")
-    cita = boton("Pedir cita", "#contacto", "right")
-    c1 = columna([logo], 10, "middle")
-    c2 = columna([marca], 25, "middle")
-    c3 = columna([tel] if landing else [menu], 45 if not landing else 45, "middle")
-    c4 = columna([cita, html_w(fuentes)], 20, "middle")
+    cita = boton("Pedir cita", "#contacto" if landing else "/#contacto", "right")
+    c1 = columna([logo], 8, "middle")
+    c2 = columna([marca], 22 if landing else 16, "middle")
+    c3 = columna([tel] if landing else [menu], 52 if landing else 58, "middle")
+    c4 = columna([cita, html_w(fuentes)], 18, "middle")
     s = seccion([c1, c2, c3, c4], C["blanco"], (10, 10))
     s["settings"]["structure"] = "40"
     return {"version": "0.4", "title": "Cabecera landing (Ads)" if landing else "Cabecera", "type": "header", "page_settings": {}, "content": [s]}

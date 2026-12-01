@@ -54,7 +54,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 52,
-      "_inline_size": null
+      "_inline_size": 52
      },
      "elements": [
       {
@@ -304,7 +304,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 48,
-      "_inline_size": null
+      "_inline_size": 48
      },
      "elements": [
       {
@@ -426,7 +426,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -580,7 +580,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -641,7 +641,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -795,7 +795,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -856,7 +856,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 55,
-      "_inline_size": null
+      "_inline_size": 55
      },
      "elements": [
       {
@@ -938,7 +938,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 45,
-      "_inline_size": null
+      "_inline_size": 45
      },
      "elements": [
       {
@@ -1156,7 +1156,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -1253,7 +1253,7 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": null
+      "_inline_size": 50
      },
      "elements": [
       {
@@ -1679,7 +1679,7 @@
          "elType": "column",
          "settings": {
           "_column_size": 50,
-          "_inline_size": null
+          "_inline_size": 50
          },
          "elements": [
           {
@@ -1941,7 +1941,7 @@
          "elType": "column",
          "settings": {
           "_column_size": 50,
-          "_inline_size": null
+          "_inline_size": 50
          },
          "elements": [
           {

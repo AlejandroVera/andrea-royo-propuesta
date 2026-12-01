@@ -48,8 +48,8 @@
      "id": "77d8c56",
      "elType": "column",
      "settings": {
-      "_column_size": 10,
-      "_inline_size": null,
+      "_column_size": 8,
+      "_inline_size": 8,
       "content_position": "middle"
      },
      "elements": [
@@ -83,8 +83,8 @@
      "id": "f8e4cb5",
      "elType": "column",
      "settings": {
-      "_column_size": 25,
-      "_inline_size": null,
+      "_column_size": 22,
+      "_inline_size": 22,
       "content_position": "middle"
      },
      "elements": [
@@ -127,8 +127,8 @@
      "id": "72ee6a2",
      "elType": "column",
      "settings": {
-      "_column_size": 45,
-      "_inline_size": null,
+      "_column_size": 52,
+      "_inline_size": 52,
       "content_position": "middle"
      },
      "elements": [
@@ -172,8 +172,8 @@
      "id": "c879b66",
      "elType": "column",
      "settings": {
-      "_column_size": 20,
-      "_inline_size": null,
+      "_column_size": 18,
+      "_inline_size": 18,
       "content_position": "middle"
      },
      "elements": [

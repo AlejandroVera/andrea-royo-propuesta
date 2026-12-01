@@ -340,7 +340,7 @@
          "elType": "column",
          "settings": {
           "_column_size": 50,
-          "_inline_size": null
+          "_inline_size": 50
          },
          "elements": [
           {
@@ -602,7 +602,7 @@
          "elType": "column",
          "settings": {
           "_column_size": 50,
-          "_inline_size": null
+          "_inline_size": 50
          },
          "elements": [
           {
