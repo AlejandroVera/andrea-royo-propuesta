@@ -1,0 +1,868 @@
+{
+ "version": "0.4",
+ "title": "Terapia para la ansiedad",
+ "type": "page",
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer",
+  "background_background": "classic",
+  "background_color": "#FBF6F2"
+ },
+ "content": [
+  {
+   "id": "ee379c6",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FBF6F2",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "0",
+     "bottom": "110",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "82",
+     "right": "20",
+     "bottom": "82",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "61",
+     "right": "16",
+     "bottom": "61",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "f21201e",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "fe749e6",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p><a href=\"/\" style=\"color:#3A2F2C;text-decoration:none\">Inicio</a> · <a href=\"/blog/\" style=\"color:#3A2F2C;text-decoration:none\">Blog</a> · Terapia para la ansiedad</p>",
+        "text_color": "#5E514D",
+        "typography_typography": "custom",
+        "typography_font_family": "Figtree",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "44c6b89",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<span height=\"8\" style=\"display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none\" valign=\"middle\" width=\"8\"></span>12 de marzo de 2026 · Por <a href=\"/sobre-mi/\" style=\"color:#3A2F2C;text-decoration:none\">Andrea Royo</a>",
+        "text_color": "#5E514D",
+        "typography_typography": "custom",
+        "typography_font_family": "Figtree",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "500",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.18,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "63087e5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Terapia para la ansiedad: síntomas, causas y cómo se trabaja en consulta<span style=\"color:#ED5B4D\">.</span>",
+        "header_size": "h1",
+        "title_color": "#3A2F2C",
+        "typography_typography": "custom",
+        "typography_font_family": "Playfair Display",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "35b7e44",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Qué es la ansiedad, por qué aparece, qué la mantiene en el tiempo y cómo se trabaja en terapia, con un pequeño ejercicio para empezar a entenderla.</p>",
+        "text_color": "#3A2F2C",
+        "typography_typography": "custom",
+        "typography_font_family": "Playfair Display",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "eaa3556",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad es uno de los motivos de consulta más frecuentes en terapia psicológica. Muchas personas buscan ayuda cuando sienten que la preocupación constante, la tensión o el miedo empiezan a interferir en su vida diaria.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Si te preguntas si necesitas terapia para la ansiedad, entender qué te está ocurriendo es el primer paso.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Síntomas de ansiedad: ¿cómo se manifiesta?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad puede aparecer de diferentes formas:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Sensación constante de preocupación o anticipación negativa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Tensión muscular, presión en el pecho o dificultad para respirar.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Pensamientos repetitivos que no se detienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Problemas de sueño.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Irritabilidad o sensación de estar desbordada/o.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>En niveles moderados, la ansiedad es una respuesta natural del cuerpo. El problema surge cuando los síntomas se vuelven persistentes y afectan a tu bienestar, tus relaciones o tu trabajo.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Por qué aparece la ansiedad?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Desde un enfoque integrador, entendemos que la ansiedad no tiene una única causa. Suele ser el resultado de varios factores:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Factores biológicos:</b> un sistema nervioso más sensible a la activación.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Factores psicológicos:</b> autoexigencia, necesidad de control o dificultad para tolerar la incertidumbre.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Experiencias pasadas:</b> vivencias de inseguridad, heridas emocionales o estilos de apego que influyen en la forma de relacionarnos.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Situaciones actuales de estrés:</b> conflictos de pareja, cambios laborales o sobrecarga emocional.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad, en muchos casos, es una forma de protección. El problema es que ese mecanismo puede mantenerse activo incluso cuando ya no es necesario.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Qué mantiene la ansiedad en el tiempo?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Hay ciertos patrones que refuerzan el malestar:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Evitar aquello que genera miedo.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Buscar seguridad constante o confirmación externa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Anticipar escenarios negativos repetidamente.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Intentar controlar cada detalle para reducir la incertidumbre.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Paradójicamente, cuanto más intentamos eliminar la ansiedad de forma inmediata, más fuerza puede tomar.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Tratamiento de la ansiedad en terapia</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>El tratamiento de la ansiedad no consiste únicamente en aplicar técnicas de relajación, aunque pueden formar parte del proceso. En terapia trabajamos de manera más profunda:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Comprendiendo la función que cumple la ansiedad en tu vida.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Identificando patrones que la activan y la mantienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Regulando el sistema nervioso de forma progresiva.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Revisando creencias, miedos y autoexigencias.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Abordando experiencias pasadas que puedan estar influyendo en el presente.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La terapia para la ansiedad busca cambios sostenibles, no soluciones rápidas.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Un ejercicio para empezar a entender tu ansiedad</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>En lugar de preguntarte «¿cómo hago para que esto desaparezca?», prueba a plantearte:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Qué intenta proteger esta ansiedad?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Qué temo que ocurra si dejo de estar en alerta?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Cuándo comenzó a intensificarse?</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Este ejercicio no sustituye un proceso terapéutico, pero puede ayudarte a empezar a observar tu ansiedad con mayor conciencia.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Si sientes que la ansiedad está afectando a tu día a día, buscar ayuda profesional puede marcar la diferencia. Si buscas apoyo presencial en Zaragoza o terapia online, puedes <a href=\"#contacto\" style='color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>escribirnos</a> para una primera llamada informativa.</p><div style=\"display:flex;gap:16px;align-items:center;margin-top:46px;padding-top:24px;border-top:1px solid #EBC9C3\">\n<img alt=\"Andrea Royo\" height=\"64\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/12/andrea-royo-psicologa-sanitaria-despacho.jpg\" style=\"display:block;max-width:100%;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:30% 82%;flex:none\" width=\"64\"/><div style=\"min-width:0\">\n<b style='color:#3A2F2C;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Andrea Royo Alejandre</b><br/><span style='font-size:16px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;line-height:1.65'>Psicóloga General Sanitaria, sexóloga y terapeuta de pareja. Coordinadora del equipo.</span>\n</div>\n</div>",
+        "text_color": "#5E514D",
+        "typography_typography": "custom",
+        "typography_font_family": "Figtree",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3b3bf4b",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FACECA",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "0",
+     "bottom": "110",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "82",
+     "right": "20",
+     "bottom": "82",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "61",
+     "right": "16",
+     "bottom": "61",
+     "left": "16",
+     "isLinked": false
+    },
+    "_element_id": "contacto"
+   },
+   "elements": [
+    {
+     "id": "5d7cfed",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "b40de56",
+       "elType": "section",
+       "settings": {
+        "background_background": "classic",
+        "background_color": "#FBF6F2",
+        "structure": "20",
+        "content_width": {
+         "unit": "px",
+         "size": 1180,
+         "sizes": []
+        },
+        "gap": "extended",
+        "content_position": "top",
+        "padding": {
+         "unit": "px",
+         "top": "64",
+         "right": "64",
+         "bottom": "64",
+         "left": "64",
+         "isLinked": false
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "48",
+         "right": "20",
+         "bottom": "48",
+         "left": "20",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "35",
+         "right": "16",
+         "bottom": "35",
+         "left": "16",
+         "isLinked": false
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f3e6ca7",
+         "elType": "column",
+         "settings": {
+          "_column_size": 50,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "35f1030",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<span height=\"8\" style=\"display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none\" valign=\"middle\" width=\"8\"></span>Cuéntanos qué necesitas",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.18,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1319d42",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "¿Hablamos?<span style=\"color:#ED5B4D\">.</span>",
+            "header_size": "h2",
+            "title_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 48,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 38,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 30,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.15,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "94db5f8",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Si la ansiedad está afectando a tu día a día, déjanos tu teléfono y te orientamos.</p>",
+            "text_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 24,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "171e1a8",
+           "elType": "widget",
+           "widgetType": "html",
+           "settings": {
+            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
+           },
+           "elements": []
+          },
+          {
+           "id": "24491df",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><svg aria-hidden=\"true\" height=\"26\" viewbox=\"0 0 48 48\" width=\"26\"><g fill=\"none\" stroke=\"#2B7FA6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\"><rect height=\"14\" rx=\"3\" width=\"20\" x=\"14\" y=\"22\"></rect><path d=\"M18 22v-4a6 6 0 0112 0v4\"></path></g><circle cx=\"24\" cy=\"29\" fill=\"#ED5B4D\" r=\"2\"></circle></svg>Sin compromiso. Si no somos la opción adecuada para ti, te orientamos hacia otra profesional.</p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "bf5b411",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><span style=\"background:#FACECA;padding:2px 14px;border-radius:8px;color:#3A2F2C\">¿Prefieres llamar o escribir?</span></p>",
+            "text_color": "#3A2F2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "86292bb",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a data-conv=\"llamada\" href=\"tel:+34614151736\" style=\"color:#3A2F2C;text-decoration:none\">614 151 736</a></p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "4305e98",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a data-conv=\"whatsapp\" href=\"https://wa.me/34614151736?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20terapia\" style=\"color:#3A2F2C;font-weight:600;text-decoration:none;border-bottom:1.5px solid #ED5B4D\">Escríbenos por WhatsApp</a></p>",
+            "text_color": "#5E514D",
+            "typography_typography": "custom",
+            "typography_font_family": "Figtree",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "e309661",
+         "elType": "column",
+         "settings": {
+          "_column_size": 50,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "4791c2e",
+           "elType": "widget",
+           "widgetType": "form",
+           "settings": {
+            "form_name": "Contacto · blog-terapia-para-la-ansiedad",
+            "form_fields": [
+             {
+              "custom_id": "nombre",
+              "field_type": "text",
+              "field_label": "Nombre",
+              "required": "true",
+              "width": "50",
+              "_id": "5c0bb40",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "telefono",
+              "field_type": "tel",
+              "field_label": "Teléfono",
+              "required": "true",
+              "width": "50",
+              "_id": "21f267e",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "modalidad",
+              "field_type": "select",
+              "field_label": "Modalidad",
+              "field_options": "Presencial en Zaragoza\nOnline\nAún no lo sé",
+              "width": "50",
+              "_id": "9a762d5",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "franja",
+              "field_type": "select",
+              "field_label": "¿Cuándo prefieres la llamada?",
+              "field_options": "Mañanas\nTardes\nMe da igual",
+              "width": "50",
+              "_id": "d1f9bdf",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "motivo",
+              "field_type": "textarea",
+              "field_label": "Cuéntanos en una frase qué te trae (opcional)",
+              "rows": "3",
+              "width": "100",
+              "_id": "a1b501d",
+              "placeholder": ""
+             },
+             {
+              "custom_id": "privacidad",
+              "field_type": "acceptance",
+              "field_label": "",
+              "required": "true",
+              "width": "100",
+              "acceptance_text": "He leído y acepto la <a href=\"/politica-de-privacidad-del-sitio-web/\">política de privacidad</a>.",
+              "_id": "823d11e",
+              "placeholder": ""
+             }
+            ],
+            "input_size": "md",
+            "show_labels": "yes",
+            "mark_required": "",
+            "button_text": "Quiero mi llamada gratuita",
+            "button_size": "md",
+            "button_width": "100",
+            "submit_actions": [
+             "email",
+             "redirect"
+            ],
+            "email_to": "psico.andrearoyo@gmail.com",
+            "email_subject": "Nueva solicitud desde la web (blog-terapia-para-la-ansiedad)",
+            "redirect_to": "/gracias/",
+            "success_message": "Recibido. Te llamaremos en menos de 24 horas laborables.",
+            "error_message": "No se ha podido enviar. Inténtalo de nuevo o llámanos al 614 151 736.",
+            "required_field_message": "Este campo es obligatorio.",
+            "label_color": "#3A2F2C",
+            "field_text_color": "#3A2F2C",
+            "field_background_color": "#FFFFFF",
+            "field_border_color": "#EBC9C3",
+            "field_border_radius": {
+             "unit": "px",
+             "top": "14",
+             "right": "14",
+             "bottom": "14",
+             "left": "14",
+             "isLinked": true
+            },
+            "button_background_color": "#F0857A",
+            "button_text_color": "#3A2F2C",
+            "button_background_hover_color": "#EC6F63",
+            "button_border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "label_typography_typography": "custom",
+            "label_typography_font_family": "Figtree",
+            "label_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "label_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "label_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "label_typography_font_weight": "500",
+            "label_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "field_typography_typography": "custom",
+            "field_typography_font_family": "Figtree",
+            "field_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "field_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "field_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "field_typography_font_weight": "400",
+            "field_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "button_typography_typography": "custom",
+            "button_typography_font_family": "Figtree",
+            "button_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "button_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "button_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "button_typography_font_weight": "600",
+            "button_typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "button_typography_text_transform": "uppercase",
+            "button_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.12,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1cd86fc",
+           "elType": "widget",
+           "widgetType": "html",
+           "settings": {
+            "html": "<svg aria-hidden=\"true\" style=\"position:static;pointer-events:none;z-index:auto;opacity:0.8;width:130px;right:7%;bottom:34px;display:block;margin:24px auto 0\" viewbox=\"0 0 160 260\" width=\"150\"><defs><filter height=\"160%\" width=\"160%\" x=\"-30%\" y=\"-30%\"><feturbulence basefrequency=\".035\" numoctaves=\"3\" seed=\"7\" type=\"fractalNoise\"></feturbulence><fedisplacementmap in=\"SourceGraphic\" scale=\"28\"></fedisplacementmap><fegaussianblur stddeviation=\"1.6\"></fegaussianblur></filter></defs>\n<g filter=\"url(#acu)\" opacity=\".55\"><ellipse cx=\"82\" cy=\"78\" fill=\"#F4AFA9\" rx=\"62\" ry=\"54\"></ellipse><ellipse cx=\"66\" cy=\"96\" fill=\"#F7C3BE\" rx=\"38\" ry=\"30\"></ellipse></g>\n<g fill=\"none\" stroke=\"#3A2F2C\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\".9\">\n<path d=\"M30 60C24 40 40 26 56 32C62 18 84 14 94 26C108 18 128 28 126 46C138 52 134 66 126 70\"></path>\n<path d=\"M30 60C34 82 58 92 80 88C102 92 122 84 126 70\"></path>\n<path d=\"M42 64C56 73 104 73 118 62\"></path>\n<path d=\"M56 32C52 44 56 54 64 58M94 26C100 38 98 50 92 56\"></path>\n<ellipse cx=\"80\" cy=\"57\" rx=\"12\" ry=\"3.6\"></ellipse>\n<path d=\"M70 55l-3-8M74 54l-1.5-9M78 53.5l-.5-10M82 53.5l.5-10M86 54l1.5-9M90 55l3-8\"></path>\n<path d=\"M80 89C81 120 76 150 79 182S75 228 77 252\"></path>\n</g></svg>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ],
+       "isInner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e04b0dc",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FBF6F2",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "0",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "0",
+     "right": "16",
+     "bottom": "0",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "e5d00a4",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "7f7595b",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": [\"MedicalBusiness\", \"LocalBusiness\"], \"@id\": \"https://andrearoyopsicologia.com/#centro\", \"name\": \"Andrea Royo Psicología\", \"description\": \"Psicólogas en Zaragoza: terapia individual, terapia de pareja y sexología, presencial y online.\", \"url\": \"https://andrearoyopsicologia.com/\", \"image\": \"https://alejandrovera.github.io/andrea-royo-propuesta/img/andrea-royo-psicologa-zaragoza-consulta.jpg\", \"logo\": \"https://andrearoyopsicologia.com/wp-content/uploads/2026/02/logo-300x300.png\", \"telephone\": \"+34614151736\", \"email\": \"psico.andrearoyo@gmail.com\", \"priceRange\": \"65 €–90 €\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"Calle del Coso 98-100, 6ª planta, puerta 5\", \"postalCode\": \"50001\", \"addressLocality\": \"Zaragoza\", \"addressRegion\": \"Aragón\", \"addressCountry\": \"ES\"}, \"areaServed\": [\"Zaragoza\", \"España\"], \"founder\": {\"@id\": \"https://andrearoyopsicologia.com/#andrea\"}, \"sameAs\": [\"https://www.instagram.com/andrearoyopsicologia/\"]}, {\"@type\": \"BlogPosting\", \"headline\": \"Terapia para la ansiedad: síntomas, causas y cómo se trabaja en consulta\", \"datePublished\": \"2026-03-12\", \"author\": {\"@type\": \"Person\", \"name\": \"Andrea Royo Alejandre\"}, \"publisher\": {\"@id\": \"https://andrearoyopsicologia.com/#centro\"}}]}</script>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

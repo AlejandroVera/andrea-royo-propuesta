@@ -1,0 +1,178 @@
+[
+ {
+  "plantilla": "index",
+  "tipo": "page",
+  "id": 26,
+  "slug": "",
+  "titulo_seo": "Psicólogo en Zaragoza | Andrea Royo Psicología · Coso 98",
+  "descripcion_seo": "Psicólogas sanitarias en el centro de Zaragoza. Terapia individual y de pareja, presencial y online. Llamada informativa gratuita de 15 minutos. Desde 65 €."
+ },
+ {
+  "plantilla": "andrea-royo",
+  "tipo": "page",
+  "id": 184,
+  "slug": "sobre-mi",
+  "titulo_seo": "Andrea Royo, psicóloga · Trauma, autoestima, pareja y sexología | Andrea Royo Psicología",
+  "descripcion_seo": "Andrea Royo Alejandre: Psicóloga General Sanitaria, sexóloga y terapeuta de pareja. Coordinadora del equipo. Terapia individual y de pareja · Online y presenc"
+ },
+ {
+  "plantilla": "equipo",
+  "tipo": "page",
+  "id": 1135,
+  "slug": "mi-equipo",
+  "titulo_seo": "Nuestro equipo de psicólogas en Zaragoza | Andrea Royo Psicología",
+  "descripcion_seo": "Conoce al equipo de Andrea Royo Psicología: cuatro psicólogas sanitarias especializadas en trauma, pareja y sexología, TOC, fobias, duelo y dificultades emocionales. Zaragoza y online."
+ },
+ {
+  "plantilla": "olga-torres",
+  "tipo": "page",
+  "id": 1150,
+  "slug": "olga",
+  "titulo_seo": "Olga Torres, psicóloga · Sexología, pareja, trauma y EMDR | Andrea Royo Psicología",
+  "descripcion_seo": "Olga Torres: Psicóloga especializada en sexología, terapia de pareja y EMDR. Terapia individual y de pareja · Online."
+ },
+ {
+  "plantilla": "elena-llopico",
+  "tipo": "page",
+  "id": 1176,
+  "slug": "elena",
+  "titulo_seo": "Elena Llopico, psicóloga · TOC, fobias, ansiedad y duelo | Andrea Royo Psicología",
+  "descripcion_seo": "Elena Llopico: Psicóloga General Sanitaria especializada en TOC y fobias. Terapia individual · Online."
+ },
+ {
+  "plantilla": "nerea-rascado",
+  "tipo": "page",
+  "id": 1187,
+  "slug": "nerea",
+  "titulo_seo": "Nerea Rascado, psicóloga · Duelo, depresión y dificultades emocionales | Andrea Royo Psicología",
+  "descripcion_seo": "Nerea Rascado: Psicóloga General Sanitaria especializada en duelo y dificultades emocionales. Terapia individual · Online y presencial en Zaragoza."
+ },
+ {
+  "plantilla": "blog",
+  "tipo": "page",
+  "id": 820,
+  "slug": "blog",
+  "titulo_seo": "Blog de psicología | Andrea Royo Psicología · Zaragoza",
+  "descripcion_seo": "Artículos de psicología del equipo de Andrea Royo Psicología: ansiedad, relaciones, pareja, duelo y bienestar emocional."
+ },
+ {
+  "plantilla": "gracias",
+  "tipo": "page",
+  "id": 1480,
+  "slug": "gracias",
+  "titulo_seo": "Gracias | Andrea Royo Psicología",
+  "descripcion_seo": "Hemos recibido tu solicitud. Te llamaremos en menos de 24 horas laborables."
+ },
+ {
+  "plantilla": "dependencia-emocional-zaragoza",
+  "tipo": "page",
+  "id": 1846,
+  "slug": "dependencia-emocional",
+  "titulo_seo": "Terapia para la dependencia emocional en Zaragoza | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia para la dependencia emocional en Zaragoza (Coso 98-100) y online. Aprende a construir relaciones desde la seguridad, sin perderte a ti misma. Llamada gratuita de 15 minutos."
+ },
+ {
+  "plantilla": "terapia-toc-online",
+  "tipo": "page",
+  "id": 1617,
+  "slug": "toc",
+  "titulo_seo": "Psicóloga especialista en TOC online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia para el TOC por videollamada con Elena Llopico, psicóloga sanitaria especializada en trastorno obsesivo-compulsivo. Llamada de valoración gratuita de 15 minutos."
+ },
+ {
+  "plantilla": "terapia-pareja-zaragoza",
+  "tipo": "page",
+  "id": 1434,
+  "slug": "terapia-de-pareja-presencial",
+  "titulo_seo": "Terapia de pareja en Zaragoza y online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia de pareja y sexología presencial en el Coso (Zaragoza) y online en toda España. Sesiones de 75 minutos por 90 €. Llamada gratuita de 15 minutos para resolver vuestras dudas."
+ },
+ {
+  "plantilla": "terapia-pareja-zaragoza",
+  "tipo": "page",
+  "id": 1528,
+  "slug": "terapia-de-pareja-online",
+  "titulo_seo": "Terapia de pareja en Zaragoza y online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia de pareja y sexología presencial en el Coso (Zaragoza) y online en toda España. Sesiones de 75 minutos por 90 €. Llamada gratuita de 15 minutos para resolver vuestras dudas."
+ },
+ {
+  "plantilla": "terapia-individual-zaragoza",
+  "tipo": "page",
+  "id": 1706,
+  "slug": "terapia-individual-presencial",
+  "titulo_seo": "Terapia individual en Zaragoza | Andrea Royo Psicología · Coso 98",
+  "descripcion_seo": "Terapia psicológica individual presencial en el centro de Zaragoza (Coso 98-100). Sesiones de 60 minutos por 70 €. Psicólogas sanitarias con distintas especialidades."
+ },
+ {
+  "plantilla": "terapia-individual-online",
+  "tipo": "page",
+  "id": 1345,
+  "slug": "terapia-individual",
+  "titulo_seo": "Terapia individual online | Psicólogas sanitarias · Andrea Royo Psicología",
+  "descripcion_seo": "Terapia psicológica individual online por videollamada, desde cualquier lugar de España. Sesiones de 60 minutos por 70 € con psicólogas sanitarias especializadas. Llamada gratuita de 15 minutos."
+ },
+ {
+  "plantilla": "aviso-legal",
+  "tipo": "page",
+  "id": 1060,
+  "slug": "aviso-legal-y-condiciones-generales-de-uso",
+  "titulo_seo": "Aviso legal y condiciones de uso | Andrea Royo Psicología",
+  "descripcion_seo": "Aviso legal y condiciones de uso de www.andrearoyopsicologia.com, titularidad de Andrea Royo Alejandre, psicóloga colegiada A-03988."
+ },
+ {
+  "plantilla": "politica-privacidad",
+  "tipo": "page",
+  "id": 1066,
+  "slug": "politica-de-privacidad-del-sitio-web",
+  "titulo_seo": "Política de privacidad | Andrea Royo Psicología",
+  "descripcion_seo": "Política de privacidad de www.andrearoyopsicologia.com, titularidad de Andrea Royo Alejandre, psicóloga colegiada A-03988."
+ },
+ {
+  "plantilla": "politica-cookies",
+  "tipo": "page",
+  "id": 1067,
+  "slug": "politica-de-cookies",
+  "titulo_seo": "Política de cookies | Andrea Royo Psicología",
+  "descripcion_seo": "Política de cookies de www.andrearoyopsicologia.com, titularidad de Andrea Royo Alejandre, psicóloga colegiada A-03988."
+ },
+ {
+  "plantilla": "terapia-para-la-ansiedad",
+  "tipo": "post",
+  "id": 829,
+  "slug": "terapia-para-la-ansiedad",
+  "titulo_seo": "Terapia para la ansiedad | Blog de Andrea Royo Psicología",
+  "descripcion_seo": "Qué es la ansiedad, por qué aparece, qué la mantiene en el tiempo y cómo se trabaja en terapia, con un pequeño ejercicio para empezar a entenderla."
+ },
+ {
+  "plantilla": "terapia-online",
+  "tipo": "page",
+  "id": null,
+  "slug": "terapia-online",
+  "titulo_seo": "Terapia psicológica online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia psicológica online en toda España con un equipo de psicólogas sanitarias especializadas. Individual (60 min, 70 €) y de pareja (75 min, 90 €). Llamada gratuita de 15 minutos."
+ },
+ {
+  "plantilla": "terapia-duelo-zaragoza",
+  "tipo": "page",
+  "id": null,
+  "slug": "terapia-duelo-zaragoza",
+  "titulo_seo": "Terapia de duelo en Zaragoza y online | Andrea Royo Psicología",
+  "descripcion_seo": "Psicólogas con formación en duelo en Zaragoza (Coso 98-100) y online: muerte de un ser querido, duelo perinatal, pérdida de una mascota o una ruptura. Llamada gratuita de 15 minutos."
+ },
+ {
+  "plantilla": "ansiedad-laboral-zaragoza",
+  "tipo": "page",
+  "id": null,
+  "slug": "ansiedad-laboral-zaragoza",
+  "titulo_seo": "Terapia para la ansiedad laboral en Zaragoza y online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia para la ansiedad laboral en Zaragoza (Coso 98-100) y online: cuando la cabeza sigue en el trabajo al acabar la jornada. Sesiones individuales de 60 minutos por 70 €."
+ },
+ {
+  "plantilla": "terapia-emdr-online",
+  "tipo": "page",
+  "id": null,
+  "slug": "terapia-emdr-online",
+  "titulo_seo": "Terapia EMDR online para trauma y apego | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia EMDR online para trauma y apego con psicólogas formadas en EMDR. Sesiones individuales de 60 minutos por 70 € y también dentro de la terapia de pareja. Llamada gratuita de 15 minutos."
+ }
+]

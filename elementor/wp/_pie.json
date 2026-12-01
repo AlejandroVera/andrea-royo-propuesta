@@ -1,0 +1,78 @@
+{
+ "version": "0.4",
+ "title": "Pie de página",
+ "type": "footer",
+ "page_settings": {},
+ "content": [
+  {
+   "id": "85b9c09",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#3A2F2C",
+    "structure": "10",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "gap": "default",
+    "content_position": "middle",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "0",
+     "right": "20",
+     "bottom": "0",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "0",
+     "right": "16",
+     "bottom": "0",
+     "left": "16",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "26edf1b",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "394afbe",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<style>@media(max-width:1024px) and (min-width:681px){.ar-g3{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:680px){.ar-g3{grid-template-columns:1fr!important}}</style><footer style=\"background:#3A2F2C;color:#E9DCD8;padding:64px 0 120px;font-size:16px\"><div style=\"max-width:min(1180px,88vw);margin:0 auto;padding:0 28px\">\n<div class=\"ar-g3\" style=\"display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px\">\n<div style=\"min-width:0\">\n<h4 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;font-size:24px;color:#fff;margin-bottom:12px;line-height:1.65'>Andrea Royo Psicología</h4>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'>Psicólogas en Zaragoza. Terapia individual, de pareja y sexología, presencial en el Coso y online.</p>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;margin-top:12px;font-size:16px;opacity:0.75;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;line-height:1.65'>Andrea Royo Alejandre · Psicóloga General Sanitaria · Nº colegiada A-03988 (COPPA)</p>\n</div>\n<div style=\"min-width:0\">\n<h4 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;font-size:24px;color:#fff;margin-bottom:12px;line-height:1.65'>Contacto</h4>\n<ul style=\"list-style:none;display:grid;gap:6px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'>C. del Coso 98-100, 6ª planta, puerta 5</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'>50001 Zaragoza</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"tel:+34614151736\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>614 151 736</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a data-conv=\"whatsapp\" href=\"https://wa.me/34614151736?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20terapia\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>WhatsApp</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"mailto:psico.andrearoyo@gmail.com\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>psico.andrearoyo@gmail.com</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"https://www.instagram.com/andrearoyopsicologia/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>@andrearoyopsicologia</a></li>\n</ul>\n</div>\n<div style=\"min-width:0\">\n<h4 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;font-size:24px;color:#fff;margin-bottom:12px;line-height:1.65'>Terapia</h4>\n<ul style=\"list-style:none;display:grid;gap:6px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Psicólogo en Zaragoza</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-individual-presencial/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Terapia individual</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-de-pareja-presencial/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Terapia de pareja y sexología</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-online/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Terapia online</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-individual/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Terapia individual online</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-duelo-zaragoza/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Terapia de duelo</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/dependencia-emocional/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Dependencia emocional</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/ansiedad-laboral-zaragoza/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Ansiedad laboral</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/terapia-emdr-online/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>EMDR online</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/toc/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>TOC</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/mi-equipo/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Nuestro equipo</a></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'><a href=\"/blog/\" style='color:#FACECA;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Blog</a></li>\n</ul>\n</div>\n</div>\n<div style=\"margin-top:44px;padding-top:18px;border-top:1px solid rgba(255, 255, 255, 0.14);display:flex;flex-wrap:wrap;gap:20px;font-size:16px;opacity:0.8\">\n<span style='min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#E9DCD8;font-size:16px;line-height:1.65'>© 2026 Andrea Royo Psicología</span><a href=\"/aviso-legal-y-condiciones-generales-de-uso/\" style='color:#FACECA;text-decoration:none;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Aviso legal</a><a href=\"/politica-de-privacidad-del-sitio-web/\" style='color:#FACECA;text-decoration:none;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Privacidad</a><a href=\"/politica-de-cookies/\" style='color:#FACECA;text-decoration:none;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Cookies</a>\n</div>\n</div></footer>"
+       },
+       "elements": []
+      },
+      {
+       "id": "2785579",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<style>@media(max-width:760px){.ar-wa{display:none!important}.ar-barra{display:flex!important}}@media(min-width:761px){.ar-barra{display:none!important}}.ar-up{opacity:0;visibility:hidden;transition:opacity .25s}.ar-up.ar-ver{opacity:1;visibility:visible}</style><a aria-label=\"Escríbenos por WhatsApp\" class=\"ar-wa\" data-conv=\"whatsapp\" href=\"https://wa.me/34614151736?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20terapia\" rel=\"noopener\" style=\"color:#fff;position:fixed;right:22px;bottom:22px;z-index:48;display:flex;align-items:center;gap:10px;background:#25D366;text-decoration:none;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 14px 30px -12px rgba(0, 0, 0, 0.35);font-weight:600;font-size:16px;font-family:Figtree,system-ui,sans-serif\" target=\"_blank\"><svg aria-hidden=\"true\" height=\"26\" style=\"width:26px;height:26px;flex:none\" viewbox=\"0 0 32 32\" width=\"26\"><path d=\"M16.04 3C9 3 3.3 8.7 3.3 15.7c0 2.3.6 4.4 1.7 6.3L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.7 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16.04 3zm0 23.3c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-4.3 1.1 1.1-4.2-.3-.4a10.5 10.5 0 01-1.6-5.5C5.4 9.9 10.2 5.2 16 5.2s10.6 4.7 10.6 10.5-4.7 10.6-10.6 10.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z\" fill=\"currentColor\"></path></svg><span style=\"min-width:0;font-family:Figtree,system-ui,sans-serif;color:#fff;font-size:16px\">¿Hablamos por WhatsApp?</span></a><button aria-label=\"Volver arriba\" class=\"ar-up\" height=\"46\" style=\"position:fixed;right:22px;bottom:90px;z-index:47;width:46px;height:46px;border-radius:50%;border:1px solid #EBC9C3;background:#fff;color:#3A2F2C;display:grid;place-items:center;box-shadow:0 10px 24px -14px rgba(58, 47, 44, 0.45);font-family:Figtree,system-ui,sans-serif\" type=\"button\" width=\"46\"><svg aria-hidden=\"true\" height=\"18\" style=\"width:18px;height:18px;flex:none\" viewbox=\"0 0 20 20\" width=\"18\"><path d=\"M10 16V4M4.5 9.5L10 4l5.5 5.5\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"></path></svg></button><nav aria-label=\"Contacto rápido\" class=\"ar-barra\" style=\"position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:none;gap:8px;background:#3A2F2C;padding:8px;border-radius:999px;box-shadow:0 16px 30px -12px rgba(58, 47, 44, 0.6)\"><a align=\"center\" data-conv=\"llamada\" href=\"tel:+34614151736\" style=\"color:#fff;flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:16px;padding:13px;border-radius:999px;font-family:Figtree,system-ui,sans-serif\">Llamar</a><a align=\"center\" data-conv=\"whatsapp\" href=\"https://wa.me/34614151736?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20terapia\" style=\"color:#fff;flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:16px;padding:13px;border-radius:999px;background:#25D366;font-family:Figtree,system-ui,sans-serif\">WhatsApp</a><a align=\"center\" data-conv=\"cta-movil\" href=\"#contacto\" style=\"color:#3A2F2C;flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:16px;padding:13px;border-radius:999px;background:#F0857A;font-family:Figtree,system-ui,sans-serif\">Pedir cita</a></nav><script>(function(){var u=document.querySelector('.ar-up');if(!u)return;function t(){u.classList.toggle('ar-ver',scrollY>700)}addEventListener('scroll',t,{passive:true});t();u.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})})})();</script>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
