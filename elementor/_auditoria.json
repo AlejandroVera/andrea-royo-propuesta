@@ -2,237 +2,397 @@
  {
   "archivo": "andrea-royo.json",
   "secciones": 5,
-  "kb": 38.2,
+  "kb": 40.8,
   "problemas": [],
   "font_sizes_html": [
-   "16px"
+   "12px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px"
   ]
  },
  {
   "archivo": "ansiedad-laboral-zaragoza.json",
   "secciones": 12,
-  "kb": 78.9,
+  "kb": 84.2,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "aviso-legal.json",
   "secciones": 2,
-  "kb": 18.2,
+  "kb": 18.8,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "17px",
+   "22px"
   ]
  },
  {
   "archivo": "blog.json",
   "secciones": 4,
-  "kb": 20.8,
+  "kb": 22.2,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "12.5px",
+   "15.5px",
+   "17px",
+   "18px",
+   "clamp(21px, 2vw, 25px)"
   ]
  },
  {
   "archivo": "dependencia-emocional-zaragoza.json",
   "secciones": 11,
-  "kb": 73.0,
+  "kb": 78.0,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "elena-llopico.json",
   "secciones": 5,
-  "kb": 38.1,
+  "kb": 40.6,
   "problemas": [],
   "font_sizes_html": [
-   "16px"
+   "12px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px"
   ]
  },
  {
   "archivo": "equipo.json",
   "secciones": 4,
-  "kb": 26.9,
+  "kb": 28.5,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "12px",
+   "13.5px",
+   "14px",
+   "15.5px",
+   "17px",
+   "18px",
+   "22px"
   ]
  },
  {
   "archivo": "gracias.json",
   "secciones": 2,
-  "kb": 6.1,
+  "kb": 7.0,
   "problemas": [],
   "font_sizes_html": []
  },
  {
   "archivo": "index.json",
   "secciones": 14,
-  "kb": 102.6,
+  "kb": 108.6,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "13.5px",
+   "13px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "21px",
+   "22px",
+   "28px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "nerea-rascado.json",
   "secciones": 5,
-  "kb": 37.5,
+  "kb": 39.9,
   "problemas": [],
   "font_sizes_html": [
-   "16px"
+   "12px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px"
   ]
  },
  {
   "archivo": "olga-torres.json",
   "secciones": 5,
-  "kb": 37.8,
+  "kb": 40.2,
   "problemas": [],
   "font_sizes_html": [
-   "16px"
+   "12px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px"
   ]
  },
  {
   "archivo": "politica-cookies.json",
   "secciones": 2,
-  "kb": 30.6,
+  "kb": 31.1,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "17px",
+   "22px",
+   "clamp(26px, 3vw, 34px)"
   ]
  },
  {
   "archivo": "politica-privacidad.json",
   "secciones": 2,
-  "kb": 37.9,
+  "kb": 38.5,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "17px",
+   "22px",
+   "clamp(26px, 3vw, 34px)"
   ]
  },
  {
   "archivo": "servicios.json",
   "secciones": 5,
-  "kb": 45.6,
+  "kb": 48.7,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "13.5px",
+   "14px",
+   "15.5px",
+   "17px",
+   "18px",
+   "clamp(21px, 2vw, 25px)"
   ]
  },
  {
   "archivo": "terapia-duelo-zaragoza.json",
   "secciones": 11,
-  "kb": 74.5,
+  "kb": 79.5,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "terapia-emdr-online.json",
   "secciones": 11,
-  "kb": 72.5,
+  "kb": 77.2,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "terapia-individual-online.json",
   "secciones": 10,
-  "kb": 71.0,
+  "kb": 75.2,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "terapia-individual-zaragoza.json",
   "secciones": 11,
-  "kb": 73.1,
+  "kb": 78.0,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "terapia-online.json",
   "secciones": 11,
-  "kb": 73.5,
+  "kb": 78.0,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px",
-   "clamp(32px,4.5vw,48px)"
+   "12px",
+   "13.5px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
+   "16.5px",
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)",
+   "clamp(34px, 4.3vw, 56px)"
   ]
  },
  {
   "archivo": "terapia-para-la-ansiedad.json",
   "secciones": 3,
-  "kb": 31.2,
+  "kb": 32.9,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "14px",
+   "15.5px",
+   "17px",
+   "18px",
+   "clamp(26px, 3vw, 34px)"
   ]
  },
  {
   "archivo": "terapia-pareja-zaragoza.json",
   "secciones": 12,
-  "kb": 84.9,
+  "kb": 90.2,
   "problemas": [],
   "font_sizes_html": [
+   "12px",
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
    "16px",
-   "24px"
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "21px",
+   "22px",
+   "50px",
+   "56px",
+   "clamp(21px, 2vw, 25px)"
   ]
  },
  {
   "archivo": "terapia-toc-online.json",
   "secciones": 12,
-  "kb": 87.5,
+  "kb": 92.7,
   "problemas": [],
   "font_sizes_html": [
+   "14.5px",
+   "14px",
+   "15.5px",
+   "15px",
    "16px",
-   "24px"
+   "17px",
+   "18px",
+   "19px",
+   "20px",
+   "21px",
+   "22px",
+   "50px",
+   "clamp(21px, 2vw, 25px)"
   ]
  },
  {
   "archivo": "_cabecera.json",
   "secciones": 1,
-  "kb": 4.9,
+  "kb": 5.2,
   "problemas": [],
-  "font_sizes_html": []
+  "font_sizes_html": [
+   "11px",
+   "19px"
+  ]
  },
  {
   "archivo": "_cabecera-landing.json",
   "secciones": 1,
-  "kb": 4.2,
+  "kb": 4.0,
   "problemas": [],
-  "font_sizes_html": []
+  "font_sizes_html": [
+   "11px",
+   "15px",
+   "19px"
+  ]
  },
  {
   "archivo": "_pie.json",
@@ -240,8 +400,10 @@
   "kb": 12.8,
   "problemas": [],
   "font_sizes_html": [
-   "16px",
-   "24px"
+   "13px",
+   "14.5px",
+   "15px",
+   "20px"
   ]
  }
 ]

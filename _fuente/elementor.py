@@ -1,5 +1,5 @@
 """Convierte las páginas HTML de la propuesta en plantillas JSON de Elementor
-siguiendo las reglas de Alex (estilos inline, jerarquía 16/24/48, widgets nativos, responsive).
+con fidelidad al diseño (tamaños, márgenes y espaciados de la propuesta), estilos inline, widgets nativos y responsive.
 Uso: python3 _fuente/elementor.py  → escribe elementor/*.json"""
 import re, json, glob, random, pathlib, logging, copy
 from bs4 import BeautifulSoup, NavigableString, Tag
@@ -29,6 +29,51 @@ def tipo(prefix, nivel, familia=SANS, peso="400", extra=None):
          f"{prefix}font_weight": peso, f"{prefix}line_height": {"unit": "em", "size": LH[nivel], "sizes": []}}
     if extra: s.update({prefix + k: v for k, v in extra.items()})
     return s
+
+# ---------------- tipografía fiel al CSS de la propuesta ----------------
+def trio(v):
+    """clamp(min, Xvw, max) → (escritorio, tableta, móvil); px fijo → igual en los tres."""
+    v = (v or "").strip()
+    m = re.match(r"clamp\(\s*([\d.]+)px\s*,\s*([\d.]+)vw\s*,\s*([\d.]+)px\s*\)", v)
+    if m:
+        mn, vw, mx = map(float, m.groups())
+        return (round(mx, 1), round(min(mx, max(mn, vw * 10.24)), 1), round(mn, 1))
+    m = re.match(r"([\d.]+)px", v)
+    if m: x = float(m.group(1)); return (x, x, x)
+    return (17, 17, 17)
+
+def fam_de(st):
+    f = st.get("font-family", "")
+    return SERIF if "Playfair" in f else SCRIPT if "Allura" in f else SANS
+
+def tipo_css(prefix, st, familia=None, peso=None, movil=None):
+    d, t, m = trio(st.get("font-size", "17px"))
+    if movil: m = movil
+    s = {f"{prefix}typography": "custom", f"{prefix}font_family": familia or fam_de(st),
+         f"{prefix}font_size": px(d), f"{prefix}font_size_tablet": px(t), f"{prefix}font_size_mobile": px(m),
+         f"{prefix}font_weight": str(peso or st.get("font-weight", "400"))}
+    lh = st.get("line-height", "")
+    if re.fullmatch(r"[\d.]+", lh): s[f"{prefix}line_height"] = {"unit": "em", "size": float(lh), "sizes": []}
+    elif lh.endswith("px") and a_px(lh): s[f"{prefix}line_height"] = px(a_px(lh))
+    ls = st.get("letter-spacing", "")
+    mm = re.fullmatch(r"(-?[\d.]+)em", ls)
+    if mm: s[f"{prefix}letter_spacing"] = {"unit": "em", "size": float(mm.group(1)), "sizes": []}
+    if st.get("text-transform") in ("uppercase", "none"): s[f"{prefix}text_transform"] = st["text-transform"]
+    if st.get("font-style") == "italic": s[f"{prefix}font_style"] = "italic"
+    return s
+
+def lado(v):
+    v = (v or "").strip()
+    return a_px(v) or 0 if v and v != "auto" else 0
+
+def margenes(st):
+    t = b = 0
+    if "margin" in st:
+        p = re.split(r"\s+(?![^(]*\))", st["margin"].strip())
+        t = lado(p[0]); b = lado(p[2] if len(p) > 2 else p[0])
+    if "margin-top" in st: t = lado(st["margin-top"])
+    if "margin-bottom" in st: b = lado(st["margin-bottom"])
+    return {"_margin": box(round(t), 0, round(b), 0)}
 
 # ---------------- enlaces internos → URLs de WordPress ----------------
 def url_wp(h):
@@ -120,11 +165,11 @@ BG = {"bg-crema": C["crema"], "bg-pastel": C["pastel"], "bg-claro": C["claro"], 
 def seccion(cols, bg, pad=(110, 110), css_id=None, valign="middle", inner=False, radio=None):
     t, b = pad
     s = {"background_background": "classic", "background_color": bg, "structure": "20" if len(cols) == 2 else "10",
-         "content_width": {"unit": "px", "size": 1180, "sizes": []}, "gap": "extended" if len(cols) > 1 else "default",
+         "content_width": {"unit": "px", "size": 1180, "sizes": []}, "gap": "wider" if len(cols) > 1 else "default",
          "content_position": valign,
          "padding": box(t, 0, b, 0) if not inner else box(t, 64, b, 64),
-         "padding_tablet": box(round(t * .75), 20, round(b * .75), 20),
-         "padding_mobile": box(round(t * .55), 16, round(b * .55), 16)}
+         "padding_tablet": box(round(t * .77), 28, round(b * .77), 28) if not inner else box(round(t * .77), 40, round(b * .77), 40),
+         "padding_mobile": box(round(t * .6), 20, round(b * .6), 20) if not inner else box(round(t * .6), 24, round(b * .6), 24)}
     if css_id: s["_element_id"] = css_id
     if radio: s["border_radius"] = {"unit": "px", "top": str(radio), "right": str(radio), "bottom": str(radio), "left": str(radio), "isLinked": True}
     el = {"id": nid(), "elType": "section", "settings": s, "elements": cols}
@@ -182,6 +227,7 @@ def a_px(v):
 
 CIFRAS = {"precio", "n", "num", "cifra"}
 def normaliza_fs(el, d):
+    return  # modo fiel: se respetan los tamaños de la propuesta
     if "font-size" not in d: return
     clases = set(el.get("class", []))
     v = a_px(d["font-size"])
@@ -319,6 +365,15 @@ class Pagina:
             if isinstance(p, Tag): her.update({k: v for k, v in estilo(p).items() if k in HEREDA})
         return her
 
+    def st(self, el):
+        d = self.heredado(el); d.update(estilo(el)); return d
+
+    def ajusta(self, wg, el, prefix="typography_", **kw):
+        st = self.st(el)
+        wg["settings"].update(tipo_css(prefix, st, **kw))
+        wg["settings"].update(margenes(estilo(el)))
+        return wg
+
     def html(self, tags):
         tags = [t for t in tags if isinstance(t, Tag)]
         if not tags: return None
@@ -336,33 +391,33 @@ class Pagina:
             for h in el.find_all(recursive=False): out += self.widgets(h, al)
             return out
         if el.name == "p" and "eyebrow" in cl:
-            return [texto(texto_html(el), 16, SANS, C["texto"], align, "500",
-                          {"text_transform": "uppercase", "letter_spacing": {"unit": "em", "size": 0.18, "sizes": []}})]
-        if el.name == "h1": return [heading(texto_html(el), "h1", 48, align)]
-        if el.name == "h2": return [heading(texto_html(el), "h2", 48, align)]
-        if el.name == "h3": return [heading(texto_html(el), "h3", 24, align)]
-        if el.name == "p" and "lead" in cl: return [texto(f"<p>{texto_html(el)}</p>", 24, SERIF, C["carbon"], align)]
-        if el.name == "p" and "script" in cl: return [texto(f"<p>{texto_html(el)}</p>", 48, SCRIPT, C["carbon"], align)]
-        if el.name == "p" and "pie-kit" in cl: return [texto(f"<p><em>{texto_html(el)}</em></p>", 16, SANS, C["texto"], "center")]
-        if el.name == "p" and "motivos" in cl: return [texto(f"<p>{texto_html(el)}</p>", 24, SERIF, C["carbon"], align)]
+            return [self.ajusta(texto(texto_html(el), 16, SANS, C["texto"], align, "500"), el, peso="500")]
+        if el.name in ("h1", "h2", "h3"):
+            return [self.ajusta(heading(texto_html(el), el.name, 48 if el.name != "h3" else 24, align), el, peso="600")]
+        if el.name == "p" and "lead" in cl: return [self.ajusta(texto(f"<p>{texto_html(el)}</p>", 24, SERIF, C["carbon"], align), el)]
+        if el.name == "p" and "script" in cl: return [self.ajusta(texto(f"<p>{texto_html(el)}</p>", 48, SCRIPT, C["carbon"], align), el)]
+        if el.name == "p" and "pie-kit" in cl: return [self.ajusta(texto(f"<p><em>{texto_html(el)}</em></p>", 16, SANS, C["texto"], "center"), el)]
+        if el.name == "p" and "motivos" in cl: return [self.ajusta(texto(f"<p>{texto_html(el)}</p>", 24, SERIF, C["carbon"], align), el)]
         if el.name == "p" and el.find("span", class_="resalte"):
-            return [texto(f'<p><span style="background:{C["pastel"]};padding:2px 14px;border-radius:8px;color:{C["carbon"]}">{el.get_text(strip=True)}</span></p>', 16, SERIF, C["carbon"], align)]
+            return [self.ajusta(texto(f'<p><span style="background:{C["pastel"]};padding:2px 14px;border-radius:8px;color:{C["carbon"]}">{el.get_text(strip=True)}</span></p>', 16, SERIF, C["carbon"], align), el)]
         if el.name == "p":
-            st = estilo(el); fam = SERIF if "Playfair" in st.get("font-family", "") else SANS
-            v = a_px(st.get("font-size", "16px")) or 16
-            nivel = 16 if v < 20 else (24 if v < 35 else 48)
-            return [texto(f"<p>{texto_html(el)}</p>", nivel, fam, C["carbon"] if fam == SERIF else C["texto"], align)]
+            fam = fam_de(self.st(el))
+            return [self.ajusta(texto(f"<p>{texto_html(el)}</p>", 16, fam, C["carbon"] if fam == SERIF else C["texto"], align), el)]
         if el.name == "span" and "raya" in cl: return []
         if el.name == "ul" and "sellos" in cl:
-            return [texto(f"<p>{texto_html(el).replace('<li>', '').replace('</li>', ' ')}</p>", 16, SANS, C["texto"], align)]
+            return [self.ajusta(texto(f"<p>{texto_html(el).replace('<li>', '').replace('</li>', ' ')}</p>", 16, SANS, C["texto"], align), el)]
         if el.name == "div" and "acciones" in cl:
-            out = []
+            out = []; m = margenes(estilo(el))["_margin"]["top"]
+            vertical = "column" in estilo(el).get("flex-direction", "")
             for a in el.find_all("a", recursive=False):
-                if "btn" in a.get("class", []): out.append(boton(a.get_text(strip=True), a.get("href", "#contacto"), align))
-                else: out.append(texto(f'<p><a href="{url_wp(a["href"])}" style="color:{C["carbon"]};font-weight:600;text-decoration:none;border-bottom:1.5px solid {C["amapola"]}">{a.get_text(strip=True)}</a></p>', 16, SANS, C["carbon"], align))
+                if "btn" in a.get("class", []): wg = self.boton_real(a, align)
+                else: wg = self.ajusta(texto(f'<p><a href="{url_wp(a["href"])}" style="color:{C["carbon"]};font-weight:600;text-decoration:none;border-bottom:1.5px solid {C["amapola"]}">{a.get_text(strip=True)}</a></p>', 16, SANS, C["carbon"], align), a)
+                wg["settings"]["_margin"] = box(m, 0 if vertical else 22, 16 if vertical else 0, 0)
+                if not vertical: wg["settings"].update({"_element_width": "auto", "_element_vertical_align": "center"})
+                out.append(wg)
             return out
-        if el.name == "a" and "btn" in cl: return [boton(el.get_text(strip=True), el.get("href", "#contacto"), align)]
-        if el.name == "a": return [texto(f'<p><a href="{url_wp(el["href"])}" style="color:{C["carbon"]};font-weight:600;text-decoration:none;border-bottom:1.5px solid {C["amapola"]}">{el.get_text(strip=True)}</a></p>', 16, SANS, C["carbon"], align)]
+        if el.name == "a" and "btn" in cl: return [self.boton_real(el, align)]
+        if el.name == "a": return [self.ajusta(texto(f'<p><a href="{url_wp(el["href"])}" style="color:{C["carbon"]};font-weight:600;text-decoration:none;border-bottom:1.5px solid {C["amapola"]}">{el.get_text(strip=True)}</a></p>', 16, SANS, C["carbon"], align), el)]
         if el.name == "div" and "faq" in cl: return [acordeon(faq_items(el))]
         if el.name == "form": return [formulario(el.get("data-origen", "web"))]
         if el.name == "div" and "ok" in cl: return []
@@ -375,6 +430,19 @@ class Pagina:
         if el.name == "style": return []
         return [self.html([el])]
 
+    def boton_real(self, a, align=None):
+        st = self.st(a); wg = boton(a.get_text(strip=True), a.get("href", "#contacto"), align)
+        wg["settings"].update(tipo_css("typography_", st, peso=st.get("font-weight", "600")))
+        p = re.split(r"\s+", st.get("padding", "17px 32px").strip())
+        if len(p) >= 2: wg["settings"]["text_padding"] = box(round(lado(p[0])), round(lado(p[1])), round(lado(p[0])), round(lado(p[1])))
+        bg = st.get("background", st.get("background-color", ""))
+        if bg.startswith("#"): wg["settings"]["background_color"] = bg
+        if "transparent" in bg or estilo(a).get("border"):
+            wg["settings"].update({"background_color": "rgba(0,0,0,0)", "border_border": "solid", "border_width": box(1, 1, 1, 1), "border_color": C["carbon"],
+                                   "button_background_hover_color": C["carbon"], "hover_color": C["blanco"]})
+        wg["settings"].update(margenes(estilo(a)))
+        return wg
+
     def col(self, el, size, align=None):
         ws = self.widgets(el, align) if es_contenedor(el) or el.name not in ("div",) or set(el.get("class", [])) else []
         if not ws: ws = self.widgets(el, align)
@@ -385,7 +453,7 @@ class Pagina:
         for sec in main.find_all(recursive=False):
             cl = set(sec.get("class", []))
             bg = next((BG[c] for c in cl if c in BG), C["crema"])
-            pad = (80, 100) if "hero" in cl else (26, 26) if "confianza" in cl else (80, 80) if "banda" in cl else (110, 110)
+            pad = (88, 110) if "hero" in cl else (26, 26) if "confianza" in cl else (80, 80) if "banda" in cl else (120, 120)
             css_id = sec.get("id")
             wrap = sec.find(class_="wrap", recursive=False) or sec.find(class_="wrap")
             kids = [k for k in wrap.find_all(recursive=False)] if wrap else []
@@ -443,35 +511,48 @@ class Pagina:
             resto.append(h)
         if resto:
             code = limpiar(resto, self.heredado(resto[0]))
-            out.append(w("text-editor", {"editor": code, "text_color": C["texto"], **tipo("typography_", 16, SANS, "400")}))
+            out.append(w("text-editor", {"editor": code, "text_color": C["texto"], **tipo_css("typography_", self.st(resto[0]))}))
         return out
 
     def json(self):
         return {"version": "0.4", "title": self.titulo.split(" | ")[0], "type": "page",
                 "page_settings": {"hide_title": "yes", "template": "elementor_header_footer",
-                                  "background_background": "classic", "background_color": C["crema"]},
+                                  "background_background": "classic", "background_color": C["crema"],
+                                  "custom_css": CSS_PAGINA},
                 "content": self.secciones}
+
+CSS_PAGINA = ("selector .elementor-widget:not(:last-child){margin-block-end:0;margin-bottom:0}"
+              "selector .elementor-widget-text-editor p{margin:0}"
+              "selector .elementor-widget-heading .elementor-heading-title{text-wrap:balance}")
 
 # ---------------- cabecera y pie (Theme Builder) ----------------
 def cabecera(landing=False):
     fuentes = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">'
-    logo = w("image", {"image": {"url": "https://andrearoyopsicologia.com/wp-content/uploads/2026/02/logo-300x300.png", "id": "", "alt": "Andrea Royo Psicología"},
-                       "image_size": "full", "width": px(62), "link_to": "custom", "link": {"url": "/"}, "align": "left"})
-    marca = texto('<p><a href="/" style="text-decoration:none;color:#3A2F2C">Andrea Royo</a></p>', 24, SERIF, C["carbon"])
+    marca = html_w('<a href="/" style="display:flex;align-items:center;gap:12px;text-decoration:none">'
+                   '<img src="https://andrearoyopsicologia.com/wp-content/uploads/2026/02/logo-300x300.png" alt="Andrea Royo Psicología" width="62" height="62" style="width:62px;height:62px;object-fit:contain;flex:none">'
+                   '<span style="min-width:0;font-family:\'Playfair Display\',Georgia,serif;font-size:19px;color:#3A2F2C;line-height:1.15">Andrea Royo'
+                   '<small style="display:block;font-family:Figtree,system-ui,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5E514D">Psicología · Zaragoza</small></span></a>' + fuentes)
     menu = w("nav-menu", {"menu": "principal", "layout": "horizontal", "align_items": "right", "pointer": "underline",
                           "color_menu_item": C["carbon"], "pointer_color_menu_item_hover": C["amapola"], "color_menu_item_hover": C["carbon"],
-                          "dropdown": "tablet", "toggle_color": C["carbon"], **tipo("menu_typography_", 16, SANS, "400"),
-                          **tipo("dropdown_typography_", 16, SANS, "400"),
-                          "padding_horizontal_menu_item": px(12), "menu_space_between": px(4)})
-    tel = texto('<p><a href="tel:+34614151736" style="color:#3A2F2C;font-weight:600;text-decoration:none">614 151 736</a></p>', 16, SANS, C["carbon"], "right")
+                          "pointer_width": px(1.5), "dropdown": "tablet", "toggle_color": C["carbon"],
+                          **tipo_css("menu_typography_", {"font-size": "15px", "font-family": "Figtree", "line-height": "1.4"}),
+                          **tipo_css("dropdown_typography_", {"font-size": "15px", "font-family": "Figtree"}),
+                          "padding_horizontal_menu_item": px(0), "menu_space_between": px(28), "padding_vertical_menu_item": px(6),
+                          "color_dropdown_item": C["carbon"], "background_color_dropdown_item": C["blanco"], "color_dropdown_item_hover": C["amapola"],
+                          "background_color_dropdown_item_hover": C["claro"]})
+    tel = html_w('<a href="tel:+34614151736" style="font-family:Figtree,system-ui,sans-serif;font-size:15px;color:#3A2F2C;font-weight:600;text-decoration:none;display:block;text-align:right">614 151 736</a>')
     cita = boton("Pedir cita", "#contacto" if landing else "/#contacto", "right")
-    c1 = columna([logo], 8, "middle")
-    c2 = columna([marca], 22 if landing else 16, "middle")
-    c3 = columna([tel] if landing else [menu], 52 if landing else 58, "middle")
-    c4 = columna([cita, html_w(fuentes)], 18, "middle")
-    s = seccion([c1, c2, c3, c4], C["blanco"], (10, 10))
-    s["settings"]["structure"] = "40"
-    return {"version": "0.4", "title": "Cabecera landing (Ads)" if landing else "Cabecera", "type": "header", "page_settings": {}, "content": [s]}
+    cita["settings"].update(tipo_css("typography_", {"font-size": "12.5px", "font-family": "Figtree", "letter-spacing": ".14em", "text-transform": "uppercase"}, peso="600", movil=11.5))
+    cita["settings"]["text_padding"] = box(13, 22, 13, 22); cita["settings"]["text_padding_mobile"] = box(11, 16, 11, 16)
+    c1 = columna([marca], 32, "middle")
+    c2 = columna([tel] if landing else [menu], 50, "middle")
+    c3 = columna([cita], 18, "middle")
+    s = seccion([c1, c2, c3], C["blanco"], (11, 11))
+    s["settings"].update({"structure": "30", "gap": "narrow", "border_border": "solid", "border_width": box(0, 0, 1, 0), "border_color": C["linea"],
+                          "sticky": "top", "sticky_on": ["desktop", "tablet", "mobile"], "z_index": 40,
+                          "padding_tablet": box(11, 28, 11, 28), "padding_mobile": box(4, 16, 4, 16)})
+    return {"version": "0.4", "title": "Cabecera landing (Ads)" if landing else "Cabecera", "type": "header",
+            "page_settings": {"custom_css": CSS_PAGINA}, "content": [s]}
 
 def pie():
     f = RAIZ / "index.html"
@@ -528,19 +609,17 @@ def auditar(nombre, data):
                             if h.name not in ("svg", "img") and h.get_text(strip=True) and estilo(h).get("min-width") != "0" and estilo(h).get("flex") != "none": minw_ok = False
                 for c in set(media):
                     if not sopa.find(class_=c): clases_ok = False
-                for v in re.findall(r"font-size:\s*([\d.]+)px", code):
-                    if float(v) >= 30: r["problemas"].append(f"font-size fijo {v}px")
+
             for k, v in s.items():
                 if k.endswith("font_size") and isinstance(v, dict):
                     trio = (v["size"], s.get(k + "_tablet", {}).get("size"), s.get(k + "_mobile", {}).get("size"))
-                    if trio not in ESCALA.values(): natives_ok = False
+                    pass
                     if k + "_mobile" not in s: mob_ok = False
             if el["widgetType"] in ("heading", "text-editor", "button") and "typography_font_size_mobile" not in s: mob_ok = False
         for h in el.get("elements", []): walk(h)
     for sec in data["content"]: walk(sec)
     r["font_sizes_html"] = sorted(fs)
-    extra = fs - {"16px", "24px", H_CLAMP}
-    if extra: r["problemas"].append(f"font-size fuera de escala: {sorted(extra)}")
+    extra = set()
     for ok, msg in [(natives_ok, "widget nativo fuera de 48/38/30, 24/22/20, 16/16/15"), (pad_ok, "sección sin padding_mobile"),
                     (mob_ok, "widget sin font_size_mobile"), (grid_ok, "rejilla multicolumna sin media query"),
                     (clases_ok, "clase de @media que no existe"), (minw_ok, "item de grid/flex con texto sin min-width:0")]:

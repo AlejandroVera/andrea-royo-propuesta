@@ -6,7 +6,8 @@
   "hide_title": "yes",
   "template": "elementor_header_footer",
   "background_background": "classic",
-  "background_color": "#FBF6F2"
+  "background_color": "#FBF6F2",
+  "custom_css": "selector .elementor-widget:not(:last-child){margin-block-end:0;margin-bottom:0}selector .elementor-widget-text-editor p{margin:0}selector .elementor-widget-heading .elementor-heading-title{text-wrap:balance}"
  },
  "content": [
   {
@@ -21,30 +22,30 @@
      "size": 1180,
      "sizes": []
     },
-    "gap": "extended",
+    "gap": "wider",
     "content_position": "middle",
     "padding": {
      "unit": "px",
-     "top": "80",
+     "top": "88",
      "right": "0",
-     "bottom": "100",
+     "bottom": "110",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "75",
-     "left": "20",
+     "top": "68",
+     "right": "28",
+     "bottom": "85",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "44",
-     "right": "16",
-     "bottom": "55",
-     "left": "16",
+     "top": "53",
+     "right": "20",
+     "bottom": "66",
+     "left": "20",
      "isLinked": false
     }
    },
@@ -69,24 +70,32 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -102,30 +111,38 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_weight": "500",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.26,
          "sizes": []
         },
         "typography_text_transform": "uppercase",
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": 0.18,
-         "sizes": []
+        "_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "22",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -142,29 +159,37 @@
         "typography_font_family": "Playfair Display",
         "typography_font_size": {
          "unit": "px",
-         "size": 48,
+         "size": 78.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 38,
+         "size": 61.4,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 30,
+         "size": 44.0,
          "sizes": []
         },
         "typography_font_weight": "600",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.15,
+         "size": 1.03,
          "sizes": []
         },
         "typography_letter_spacing": {
          "unit": "em",
          "size": -0.02,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -180,24 +205,37 @@
         "typography_font_family": "Playfair Display",
         "typography_font_size": {
          "unit": "px",
-         "size": 24,
+         "size": 23.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 22,
+         "size": 20.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 20,
+         "size": 20.0,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.3,
+         "size": 1.5,
          "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.005,
+         "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "22",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -213,24 +251,32 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 14.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 14.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 14.0,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "10",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -246,10 +292,10 @@
          "is_external": "",
          "nofollow": ""
         },
-        "background_color": "#F0857A",
+        "background_color": "rgba(0,0,0,0)",
         "button_text_color": "#3A2F2C",
-        "hover_color": "#3A2F2C",
-        "button_background_hover_color": "#EC6F63",
+        "hover_color": "#FFFFFF",
+        "button_background_hover_color": "#3A2F2C",
         "border_radius": {
          "unit": "px",
          "top": "999",
@@ -270,31 +316,51 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_weight": "600",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
         },
         "typography_text_transform": "uppercase",
         "typography_letter_spacing": {
          "unit": "em",
-         "size": 0.12,
+         "size": 0.14,
          "sizes": []
-        }
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": false
+        },
+        "border_color": "#3A2F2C",
+        "_margin": {
+         "unit": "px",
+         "top": "38",
+         "right": "22",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_element_width": "auto",
+        "_element_vertical_align": "center"
        },
        "elements": []
       },
@@ -309,25 +375,35 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 17.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 17.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 17.0,
          "sizes": []
         },
-        "typography_font_weight": "400",
+        "typography_font_weight": "600",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
-        }
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "38",
+         "right": "22",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_element_width": "auto",
+        "_element_vertical_align": "center"
        },
        "elements": []
       }
@@ -370,26 +446,26 @@
     "content_position": "middle",
     "padding": {
      "unit": "px",
-     "top": "110",
+     "top": "120",
      "right": "0",
-     "bottom": "110",
+     "bottom": "120",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "82",
-     "right": "20",
-     "bottom": "82",
-     "left": "20",
+     "top": "92",
+     "right": "28",
+     "bottom": "92",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "61",
-     "right": "16",
-     "bottom": "61",
-     "left": "16",
+     "top": "72",
+     "right": "20",
+     "bottom": "72",
+     "left": "20",
      "isLinked": false
     }
    },
@@ -414,7 +490,7 @@
          "size": 1180,
          "sizes": []
         },
-        "gap": "extended",
+        "gap": "wider",
         "content_position": "top",
         "padding": {
          "unit": "px",
@@ -426,18 +502,18 @@
         },
         "padding_tablet": {
          "unit": "px",
-         "top": "48",
-         "right": "20",
-         "bottom": "48",
-         "left": "20",
+         "top": "49",
+         "right": "40",
+         "bottom": "49",
+         "left": "40",
          "isLinked": false
         },
         "padding_mobile": {
          "unit": "px",
-         "top": "35",
-         "right": "16",
-         "bottom": "35",
-         "left": "16",
+         "top": "38",
+         "right": "24",
+         "bottom": "38",
+         "left": "24",
          "isLinked": false
         },
         "border_radius": {
@@ -463,7 +539,7 @@
            "elType": "widget",
            "widgetType": "html",
            "settings": {
-            "html": "<div style=\"max-width:min(760px,88vw)\">\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Siempre me ha interesado comprender qué hay detrás de lo que sentimos, cómo nos relacionamos y por qué, a veces, repetimos situaciones que nos hacen daño incluso cuando queremos hacer las cosas de otra manera.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>En terapia me gusta ir más allá de lo que ocurre en el presente, conocer tu historia y entender cómo tus experiencias pueden estar influyendo en tu forma de sentir, pensar y relacionarte.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Para mí, lo importante es que podamos construir un proceso que tenga sentido para ti. Sin recetas universales, con cercanía y con espacio para comprenderte de una manera diferente.</p>\n</div>"
+            "html": "<div style=\"max-width:min(760px,88vw)\">\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Siempre me ha interesado comprender qué hay detrás de lo que sentimos, cómo nos relacionamos y por qué, a veces, repetimos situaciones que nos hacen daño incluso cuando queremos hacer las cosas de otra manera.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>En terapia me gusta ir más allá de lo que ocurre en el presente, conocer tu historia y entender cómo tus experiencias pueden estar influyendo en tu forma de sentir, pensar y relacionarte.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Para mí, lo importante es que podamos construir un proceso que tenga sentido para ti. Sin recetas universales, con cercanía y con espacio para comprenderte de una manera diferente.</p>\n</div>"
            },
            "elements": []
           }
@@ -489,29 +565,37 @@
             "typography_font_family": "Playfair Display",
             "typography_font_size": {
              "unit": "px",
-             "size": 48,
+             "size": 34.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 38,
+             "size": 30.7,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 30,
+             "size": 26.0,
              "sizes": []
             },
             "typography_font_weight": "600",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.15,
+             "size": 1.08,
              "sizes": []
             },
             "typography_letter_spacing": {
              "unit": "em",
              "size": -0.02,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -521,7 +605,7 @@
            "elType": "widget",
            "widgetType": "html",
            "settings": {
-            "html": "<ul style=\"list-style:none;display:grid;gap:14px;margin-top:22px;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Trauma y heridas de la infancia.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Autoestima y dependencia emocional.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Ansiedad y dificultades emocionales.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Relaciones personales y vínculos afectivos.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Sexualidad y dificultades sexuales.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16px;line-height:1.65'>Crisis de pareja y problemas de comunicación.</span>\n</li>\n</ul>"
+            "html": "<ul style=\"list-style:none;display:grid;gap:14px;margin-top:22px;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Trauma y heridas de la infancia.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Autoestima y dependencia emocional.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Ansiedad y dificultades emocionales.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Relaciones personales y vínculos afectivos.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Sexualidad y dificultades sexuales.</span>\n</li>\n<li style='overflow-wrap:break-word;display:flex;gap:12px;font-size:16.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<svg aria-hidden=\"true\" height=\"20\" style=\"width:22px;height:20px;margin-top:3px;flex:none\" viewbox=\"0 0 24 24\" width=\"20\"><circle cx=\"12\" cy=\"12\" fill=\"#6EC1E4\" r=\"11\"></circle><path d=\"M7 12.5l3.2 3.2L17 9\" fill=\"none\" stroke=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path></svg><span style='flex:1 1 auto;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#3A2F2C;font-size:16.5px;line-height:1.65'>Crisis de pareja y problemas de comunicación.</span>\n</li>\n</ul>"
            },
            "elements": []
           }
@@ -546,30 +630,30 @@
      "size": 1180,
      "sizes": []
     },
-    "gap": "extended",
+    "gap": "wider",
     "content_position": "top",
     "padding": {
      "unit": "px",
-     "top": "110",
+     "top": "120",
      "right": "0",
-     "bottom": "110",
+     "bottom": "120",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "82",
-     "right": "20",
-     "bottom": "82",
-     "left": "20",
+     "top": "92",
+     "right": "28",
+     "bottom": "92",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "61",
-     "right": "16",
-     "bottom": "61",
-     "left": "16",
+     "top": "72",
+     "right": "20",
+     "bottom": "72",
+     "left": "20",
      "isLinked": false
     }
    },
@@ -588,7 +672,7 @@
        "elType": "widget",
        "widgetType": "html",
        "settings": {
-        "html": "<div style=\"max-width:min(760px,88vw)\">\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;font-size:16px;letter-spacing:0.26em;text-transform:uppercase;color:#5E514D;margin-bottom:22px;display:flex;align-items:center;gap:10px;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'><span height=\"8\" style='display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65' valign=\"middle\" width=\"8\"></span>Mi manera de trabajar</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Trabajo desde un enfoque integrador con perspectiva de trauma, teniendo en cuenta que nuestras experiencias, emociones y relaciones están conectadas.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Mi formación en trauma, sexología, terapia de pareja e IFS me permite incorporar diferentes herramientas terapéuticas según lo que necesites trabajar.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Me gusta que la terapia sea un trabajo compartido. No se trata de decirte qué debes hacer, sino de comprender juntas lo que te ocurre y explorar nuevas formas de afrontarlo.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Y si hay algo que me emociona de esta profesión, son esos pequeños cambios que, casi sin darnos cuenta, terminan marcando una gran diferencia en cómo nos sentimos y nos relacionamos.</p>\n</div>"
+        "html": "<div style=\"max-width:min(760px,88vw)\">\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;font-size:12px;letter-spacing:0.26em;text-transform:uppercase;color:#5E514D;margin-bottom:22px;display:flex;align-items:center;gap:10px;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'><span height=\"8\" style='display:inline-block;width:8px;height:8px;border-radius:50%;background:#6EC1E4;margin-right:10px;vertical-align:middle;flex:none;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:12px;line-height:1.65' valign=\"middle\" width=\"8\"></span>Mi manera de trabajar</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Trabajo desde un enfoque integrador con perspectiva de trauma, teniendo en cuenta que nuestras experiencias, emociones y relaciones están conectadas.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Mi formación en trauma, sexología, terapia de pareja e IFS me permite incorporar diferentes herramientas terapéuticas según lo que necesites trabajar.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Me gusta que la terapia sea un trabajo compartido. No se trata de decirte qué debes hacer, sino de comprender juntas lo que te ocurre y explorar nuevas formas de afrontarlo.</p>\n<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Y si hay algo que me emociona de esta profesión, son esos pequeños cambios que, casi sin darnos cuenta, terminan marcando una gran diferencia en cómo nos sentimos y nos relacionamos.</p>\n</div>"
        },
        "elements": []
       }
@@ -613,30 +697,38 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_weight": "500",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.26,
          "sizes": []
         },
         "typography_text_transform": "uppercase",
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": 0.18,
-         "sizes": []
+        "_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "22",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -646,7 +738,7 @@
        "elType": "widget",
        "widgetType": "html",
        "settings": {
-        "html": "<ul style=\"list-style:none;display:grid;gap:10px;margin-top:4px;font-size:16px;border-top:0;padding-top:0;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Grado en Psicología.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Máster en Psicología General Sanitaria.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Máster en Sexología y Terapia de Pareja.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Máster en Intervención en Trauma.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Formación en IFS (Internal Family Systems).</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Formación en duelo.</b></li>\n</ul>"
+        "html": "<ul style=\"list-style:none;display:grid;gap:10px;margin-top:4px;font-size:15px;border-top:0;padding-top:0;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Grado en Psicología.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Máster en Psicología General Sanitaria.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Máster en Sexología y Terapia de Pareja.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Máster en Intervención en Trauma.</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Formación en IFS (Internal Family Systems).</b></li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:15px;line-height:1.65'><b style='color:#3A2F2C;font-weight:600;font-family:\"Figtree\", system-ui, sans-serif;font-size:15px;line-height:1.65'>Formación en duelo.</b></li>\n</ul>"
        },
        "elements": []
       },
@@ -661,24 +753,32 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 15.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 15.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 15.0,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "28",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -703,26 +803,26 @@
     "content_position": "middle",
     "padding": {
      "unit": "px",
-     "top": "110",
+     "top": "120",
      "right": "0",
-     "bottom": "110",
+     "bottom": "120",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "82",
-     "right": "20",
-     "bottom": "82",
-     "left": "20",
+     "top": "92",
+     "right": "28",
+     "bottom": "92",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "61",
-     "right": "16",
-     "bottom": "61",
-     "left": "16",
+     "top": "72",
+     "right": "20",
+     "bottom": "72",
+     "left": "20",
      "isLinked": false
     },
     "_element_id": "contacto"
@@ -748,7 +848,7 @@
          "size": 1180,
          "sizes": []
         },
-        "gap": "extended",
+        "gap": "wider",
         "content_position": "top",
         "padding": {
          "unit": "px",
@@ -760,18 +860,18 @@
         },
         "padding_tablet": {
          "unit": "px",
-         "top": "48",
-         "right": "20",
-         "bottom": "48",
-         "left": "20",
+         "top": "49",
+         "right": "40",
+         "bottom": "49",
+         "left": "40",
          "isLinked": false
         },
         "padding_mobile": {
          "unit": "px",
-         "top": "35",
-         "right": "16",
-         "bottom": "35",
-         "left": "16",
+         "top": "38",
+         "right": "24",
+         "bottom": "38",
+         "left": "24",
          "isLinked": false
         },
         "border_radius": {
@@ -803,30 +903,38 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_weight": "500",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.26,
              "sizes": []
             },
             "typography_text_transform": "uppercase",
-            "typography_letter_spacing": {
-             "unit": "em",
-             "size": 0.18,
-             "sizes": []
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "22",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -843,29 +951,37 @@
             "typography_font_family": "Playfair Display",
             "typography_font_size": {
              "unit": "px",
-             "size": 48,
+             "size": 56.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 38,
+             "size": 44.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 30,
+             "size": 34.0,
              "sizes": []
             },
             "typography_font_weight": "600",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.15,
+             "size": 1.08,
              "sizes": []
             },
             "typography_letter_spacing": {
              "unit": "em",
              "size": -0.02,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -881,24 +997,37 @@
             "typography_font_family": "Playfair Display",
             "typography_font_size": {
              "unit": "px",
-             "size": 24,
+             "size": 23.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 22,
+             "size": 20.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 20,
+             "size": 20.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.3,
+             "size": 1.5,
              "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.005,
+             "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "16",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -914,24 +1043,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "12",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -941,7 +1078,7 @@
            "elType": "widget",
            "widgetType": "html",
            "settings": {
-            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
+            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
            },
            "elements": []
           },
@@ -956,24 +1093,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "18",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -986,27 +1131,35 @@
             "editor": "<p><span style=\"background:#FACECA;padding:2px 14px;border-radius:8px;color:#3A2F2C\">¿Prefieres llamar o escribir?</span></p>",
             "text_color": "#3A2F2C",
             "typography_typography": "custom",
-            "typography_font_family": "Playfair Display",
+            "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "26",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -1022,24 +1175,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -1055,24 +1216,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "6",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -1311,17 +1480,17 @@
     "padding_tablet": {
      "unit": "px",
      "top": "0",
-     "right": "20",
+     "right": "28",
      "bottom": "0",
-     "left": "20",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
      "top": "0",
-     "right": "16",
+     "right": "20",
      "bottom": "0",
-     "left": "16",
+     "left": "20",
      "isLinked": false
     }
    },

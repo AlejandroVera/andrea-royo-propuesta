@@ -6,7 +6,8 @@
   "hide_title": "yes",
   "template": "elementor_header_footer",
   "background_background": "classic",
-  "background_color": "#FBF6F2"
+  "background_color": "#FBF6F2",
+  "custom_css": "selector .elementor-widget:not(:last-child){margin-block-end:0;margin-bottom:0}selector .elementor-widget-text-editor p{margin:0}selector .elementor-widget-heading .elementor-heading-title{text-wrap:balance}"
  },
  "content": [
   {
@@ -25,26 +26,26 @@
     "content_position": "middle",
     "padding": {
      "unit": "px",
-     "top": "110",
+     "top": "120",
      "right": "0",
-     "bottom": "110",
+     "bottom": "120",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "82",
-     "right": "20",
-     "bottom": "82",
-     "left": "20",
+     "top": "92",
+     "right": "28",
+     "bottom": "92",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "61",
-     "right": "16",
-     "bottom": "61",
-     "left": "16",
+     "top": "72",
+     "right": "20",
+     "bottom": "72",
+     "left": "20",
      "isLinked": false
     }
    },
@@ -68,24 +69,32 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 13.5,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "14",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -101,30 +110,38 @@
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 12.0,
          "sizes": []
         },
         "typography_font_weight": "500",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.26,
          "sizes": []
         },
         "typography_text_transform": "uppercase",
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": 0.18,
-         "sizes": []
+        "_margin": {
+         "unit": "px",
+         "top": "14",
+         "right": "0",
+         "bottom": "22",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -141,29 +158,37 @@
         "typography_font_family": "Playfair Display",
         "typography_font_size": {
          "unit": "px",
-         "size": 48,
+         "size": 58.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 38,
+         "size": 51.2,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 30,
+         "size": 36.0,
          "sizes": []
         },
         "typography_font_weight": "600",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.15,
+         "size": 1.03,
          "sizes": []
         },
         "typography_letter_spacing": {
          "unit": "em",
          "size": -0.02,
          "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -179,24 +204,37 @@
         "typography_font_family": "Playfair Display",
         "typography_font_size": {
          "unit": "px",
-         "size": 24,
+         "size": 23.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 22,
+         "size": 20.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 20,
+         "size": 20.0,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.3,
+         "size": 1.5,
          "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.005,
+         "sizes": []
+        },
+        "_margin": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         }
        },
        "elements": []
@@ -206,29 +244,29 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad es uno de los motivos de consulta más frecuentes en terapia psicológica. Muchas personas buscan ayuda cuando sienten que la preocupación constante, la tensión o el miedo empiezan a interferir en su vida diaria.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Si te preguntas si necesitas terapia para la ansiedad, entender qué te está ocurriendo es el primer paso.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Síntomas de ansiedad: ¿cómo se manifiesta?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad puede aparecer de diferentes formas:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Sensación constante de preocupación o anticipación negativa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Tensión muscular, presión en el pecho o dificultad para respirar.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Pensamientos repetitivos que no se detienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Problemas de sueño.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Irritabilidad o sensación de estar desbordada/o.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>En niveles moderados, la ansiedad es una respuesta natural del cuerpo. El problema surge cuando los síntomas se vuelven persistentes y afectan a tu bienestar, tus relaciones o tu trabajo.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Por qué aparece la ansiedad?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Desde un enfoque integrador, entendemos que la ansiedad no tiene una única causa. Suele ser el resultado de varios factores:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Factores biológicos:</b> un sistema nervioso más sensible a la activación.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Factores psicológicos:</b> autoexigencia, necesidad de control o dificultad para tolerar la incertidumbre.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Experiencias pasadas:</b> vivencias de inseguridad, heridas emocionales o estilos de apego que influyen en la forma de relacionarnos.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Situaciones actuales de estrés:</b> conflictos de pareja, cambios laborales o sobrecarga emocional.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La ansiedad, en muchos casos, es una forma de protección. El problema es que ese mecanismo puede mantenerse activo incluso cuando ya no es necesario.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Qué mantiene la ansiedad en el tiempo?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Hay ciertos patrones que refuerzan el malestar:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Evitar aquello que genera miedo.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Buscar seguridad constante o confirmación externa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Anticipar escenarios negativos repetidamente.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Intentar controlar cada detalle para reducir la incertidumbre.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Paradójicamente, cuanto más intentamos eliminar la ansiedad de forma inmediata, más fuerza puede tomar.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Tratamiento de la ansiedad en terapia</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>El tratamiento de la ansiedad no consiste únicamente en aplicar técnicas de relajación, aunque pueden formar parte del proceso. En terapia trabajamos de manera más profunda:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Comprendiendo la función que cumple la ansiedad en tu vida.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Identificando patrones que la activan y la mantienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Regulando el sistema nervioso de forma progresiva.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Revisando creencias, miedos y autoexigencias.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Abordando experiencias pasadas que puedan estar influyendo en el presente.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>La terapia para la ansiedad busca cambios sostenibles, no soluciones rápidas.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:24px;line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Un ejercicio para empezar a entender tu ansiedad</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>En lugar de preguntarte «¿cómo hago para que esto desaparezca?», prueba a plantearte:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Qué intenta proteger esta ansiedad?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Qué temo que ocurra si dejo de estar en alerta?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>¿Cuándo comenzó a intensificarse?</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Este ejercicio no sustituye un proceso terapéutico, pero puede ayudarte a empezar a observar tu ansiedad con mayor conciencia.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:16px;line-height:1.65'>Si sientes que la ansiedad está afectando a tu día a día, buscar ayuda profesional puede marcar la diferencia. Si buscas apoyo presencial en Zaragoza o terapia online, puedes <a href=\"#contacto\" style='color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>escribirnos</a> para una primera llamada informativa.</p><div style=\"display:flex;gap:16px;align-items:center;margin-top:46px;padding-top:24px;border-top:1px solid #EBC9C3\">\n<img alt=\"Andrea Royo\" height=\"64\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/12/andrea-royo-psicologa-sanitaria-despacho.jpg\" style=\"display:block;max-width:100%;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:30% 82%;flex:none\" width=\"64\"/><div style=\"min-width:0\">\n<b style='color:#3A2F2C;font-family:\"Figtree\", system-ui, sans-serif;font-size:16px;line-height:1.65'>Andrea Royo Alejandre</b><br/><span style='font-size:16px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;line-height:1.65'>Psicóloga General Sanitaria, sexóloga y terapeuta de pareja. Coordinadora del equipo.</span>\n</div>\n</div>",
+        "editor": "<p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>La ansiedad es uno de los motivos de consulta más frecuentes en terapia psicológica. Muchas personas buscan ayuda cuando sienten que la preocupación constante, la tensión o el miedo empiezan a interferir en su vida diaria.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Si te preguntas si necesitas terapia para la ansiedad, entender qué te está ocurriendo es el primer paso.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:clamp(26px, 3vw, 34px);line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Síntomas de ansiedad: ¿cómo se manifiesta?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>La ansiedad puede aparecer de diferentes formas:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Sensación constante de preocupación o anticipación negativa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Tensión muscular, presión en el pecho o dificultad para respirar.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Pensamientos repetitivos que no se detienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Problemas de sueño.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Irritabilidad o sensación de estar desbordada/o.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>En niveles moderados, la ansiedad es una respuesta natural del cuerpo. El problema surge cuando los síntomas se vuelven persistentes y afectan a tu bienestar, tus relaciones o tu trabajo.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:clamp(26px, 3vw, 34px);line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Por qué aparece la ansiedad?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Desde un enfoque integrador, entendemos que la ansiedad no tiene una única causa. Suele ser el resultado de varios factores:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Factores biológicos:</b> un sistema nervioso más sensible a la activación.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Factores psicológicos:</b> autoexigencia, necesidad de control o dificultad para tolerar la incertidumbre.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Experiencias pasadas:</b> vivencias de inseguridad, heridas emocionales o estilos de apego que influyen en la forma de relacionarnos.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>\n<b style='font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Situaciones actuales de estrés:</b> conflictos de pareja, cambios laborales o sobrecarga emocional.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>La ansiedad, en muchos casos, es una forma de protección. El problema es que ese mecanismo puede mantenerse activo incluso cuando ya no es necesario.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:clamp(26px, 3vw, 34px);line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>¿Qué mantiene la ansiedad en el tiempo?</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Hay ciertos patrones que refuerzan el malestar:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Evitar aquello que genera miedo.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Buscar seguridad constante o confirmación externa.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Anticipar escenarios negativos repetidamente.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Intentar controlar cada detalle para reducir la incertidumbre.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Paradójicamente, cuanto más intentamos eliminar la ansiedad de forma inmediata, más fuerza puede tomar.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:clamp(26px, 3vw, 34px);line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Tratamiento de la ansiedad en terapia</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>El tratamiento de la ansiedad no consiste únicamente en aplicar técnicas de relajación, aunque pueden formar parte del proceso. En terapia trabajamos de manera más profunda:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Comprendiendo la función que cumple la ansiedad en tu vida.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Identificando patrones que la activan y la mantienen.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Regulando el sistema nervioso de forma progresiva.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Revisando creencias, miedos y autoexigencias.</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Abordando experiencias pasadas que puedan estar influyendo en el presente.</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>La terapia para la ansiedad busca cambios sostenibles, no soluciones rápidas.</p><h2 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.02em;text-wrap:balance;font-size:clamp(26px, 3vw, 34px);line-height:1.08;overflow-wrap:break-word;margin:42px 0 12px'>Un ejercicio para empezar a entender tu ansiedad</h2><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>En lugar de preguntarte «¿cómo hago para que esto desaparezca?», prueba a plantearte:</p><ul style=\"margin:14px 0 0 22px;display:grid;gap:8px\">\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>¿Qué intenta proteger esta ansiedad?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>¿Qué temo que ocurra si dejo de estar en alerta?</li>\n<li style='overflow-wrap:break-word;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>¿Cuándo comenzó a intensificarse?</li>\n</ul><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Este ejercicio no sustituye un proceso terapéutico, pero puede ayudarte a empezar a observar tu ansiedad con mayor conciencia.</p><p style='max-width:none;text-wrap:pretty;overflow-wrap:break-word;margin-top:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;font-size:17px;line-height:1.65'>Si sientes que la ansiedad está afectando a tu día a día, buscar ayuda profesional puede marcar la diferencia. Si buscas apoyo presencial en Zaragoza o terapia online, puedes <a href=\"#contacto\" style='color:#3A2F2C;border-bottom:1.5px solid #ED5B4D;text-decoration:none;font-family:\"Figtree\", system-ui, sans-serif;font-size:17px;line-height:1.65'>escribirnos</a> para una primera llamada informativa.</p><div style=\"display:flex;gap:16px;align-items:center;margin-top:46px;padding-top:24px;border-top:1px solid #EBC9C3\">\n<img alt=\"Andrea Royo\" height=\"64\" src=\"https://andrearoyopsicologia.com/wp-content/uploads/2026/12/andrea-royo-psicologa-sanitaria-despacho.jpg\" style=\"display:block;max-width:100%;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:30% 82%;flex:none\" width=\"64\"/><div style=\"min-width:0\">\n<b style='color:#3A2F2C;font-family:\"Figtree\", system-ui, sans-serif;font-size:17px;line-height:1.65'>Andrea Royo Alejandre</b><br/><span style='font-size:14px;font-family:\"Figtree\", system-ui, sans-serif;color:#5E514D;line-height:1.65'>Psicóloga General Sanitaria, sexóloga y terapeuta de pareja. Coordinadora del equipo.</span>\n</div>\n</div>",
         "text_color": "#5E514D",
         "typography_typography": "custom",
         "typography_font_family": "Figtree",
         "typography_font_size": {
          "unit": "px",
-         "size": 16,
+         "size": 17.0,
          "sizes": []
         },
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 16,
+         "size": 17.0,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 15,
+         "size": 17.0,
          "sizes": []
         },
         "typography_font_weight": "400",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.6,
+         "size": 1.65,
          "sizes": []
         }
        },
@@ -254,26 +292,26 @@
     "content_position": "middle",
     "padding": {
      "unit": "px",
-     "top": "110",
+     "top": "120",
      "right": "0",
-     "bottom": "110",
+     "bottom": "120",
      "left": "0",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "82",
-     "right": "20",
-     "bottom": "82",
-     "left": "20",
+     "top": "92",
+     "right": "28",
+     "bottom": "92",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "61",
-     "right": "16",
-     "bottom": "61",
-     "left": "16",
+     "top": "72",
+     "right": "20",
+     "bottom": "72",
+     "left": "20",
      "isLinked": false
     },
     "_element_id": "contacto"
@@ -299,7 +337,7 @@
          "size": 1180,
          "sizes": []
         },
-        "gap": "extended",
+        "gap": "wider",
         "content_position": "top",
         "padding": {
          "unit": "px",
@@ -311,18 +349,18 @@
         },
         "padding_tablet": {
          "unit": "px",
-         "top": "48",
-         "right": "20",
-         "bottom": "48",
-         "left": "20",
+         "top": "49",
+         "right": "40",
+         "bottom": "49",
+         "left": "40",
          "isLinked": false
         },
         "padding_mobile": {
          "unit": "px",
-         "top": "35",
-         "right": "16",
-         "bottom": "35",
-         "left": "16",
+         "top": "38",
+         "right": "24",
+         "bottom": "38",
+         "left": "24",
          "isLinked": false
         },
         "border_radius": {
@@ -354,30 +392,38 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 12.0,
              "sizes": []
             },
             "typography_font_weight": "500",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.26,
              "sizes": []
             },
             "typography_text_transform": "uppercase",
-            "typography_letter_spacing": {
-             "unit": "em",
-             "size": 0.18,
-             "sizes": []
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "22",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -394,29 +440,37 @@
             "typography_font_family": "Playfair Display",
             "typography_font_size": {
              "unit": "px",
-             "size": 48,
+             "size": 56.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 38,
+             "size": 44.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 30,
+             "size": 34.0,
              "sizes": []
             },
             "typography_font_weight": "600",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.15,
+             "size": 1.08,
              "sizes": []
             },
             "typography_letter_spacing": {
              "unit": "em",
              "size": -0.02,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -432,24 +486,37 @@
             "typography_font_family": "Playfair Display",
             "typography_font_size": {
              "unit": "px",
-             "size": 24,
+             "size": 23.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 22,
+             "size": 20.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 20,
+             "size": 20.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.3,
+             "size": 1.5,
              "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.005,
+             "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "16",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -459,7 +526,7 @@
            "elType": "widget",
            "widgetType": "html",
            "settings": {
-            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:16px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:16px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
+            "html": "<ol style=\"list-style:none;display:grid;gap:14px;margin-top:30px;counter-reset:d;padding-left:0;margin-left:0\">\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">1</span>Nos cuentas qué necesitas (1 minuto).</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">2</span>Te orientamos hacia la psicóloga que mejor encaja contigo.</li>\n<li style='overflow-wrap:break-word;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#3A2F2C;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>\n<span height=\"40\" style='width:40px;height:40px;border-radius:50%;background:#E6F4FA;color:#2B7FA6;display:grid;place-items:center;font-weight:600;font-family:\"Playfair Display\", Georgia, serif;font-size:18px;flex:none;line-height:1.65' width=\"40\">3</span>Ella te llama: 15 minutos gratis para resolver dudas.</li>\n</ol>"
            },
            "elements": []
           },
@@ -474,24 +541,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 14.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "18",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -504,27 +579,35 @@
             "editor": "<p><span style=\"background:#FACECA;padding:2px 14px;border-radius:8px;color:#3A2F2C\">¿Prefieres llamar o escribir?</span></p>",
             "text_color": "#3A2F2C",
             "typography_typography": "custom",
-            "typography_font_family": "Playfair Display",
+            "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "26",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -540,24 +623,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -573,24 +664,32 @@
             "typography_font_family": "Figtree",
             "typography_font_size": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_tablet": {
              "unit": "px",
-             "size": 16,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 15,
+             "size": 17.0,
              "sizes": []
             },
             "typography_font_weight": "400",
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.65,
              "sizes": []
+            },
+            "_margin": {
+             "unit": "px",
+             "top": "6",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
             }
            },
            "elements": []
@@ -829,17 +928,17 @@
     "padding_tablet": {
      "unit": "px",
      "top": "0",
-     "right": "20",
+     "right": "28",
      "bottom": "0",
-     "left": "20",
+     "left": "28",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
      "top": "0",
-     "right": "16",
+     "right": "20",
      "bottom": "0",
-     "left": "16",
+     "left": "20",
      "isLinked": false
     }
    },
