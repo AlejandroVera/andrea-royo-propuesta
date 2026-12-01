@@ -244,6 +244,8 @@ def limpiar(fragmento_tags, heredado):
                 poner(h, hd)
         if el.name in ("p", "h1", "h2", "h3", "li"): d["overflow-wrap"] = "break-word"
         if el.name in ("ul", "ol") and "none" in (d.get("list-style", "") + d.get("list-style-type", "")): d.setdefault("padding-left", "0"); d.setdefault("margin-left", "0")
+        if el.name == "a" and d.get("white-space") == "nowrap" and "flex" in d.get("display", ""):
+            d["white-space"] = "normal"; d["max-width"] = "100%"; d["text-align"] = "center"
         if el.name == "a" and el.get("href"): el["href"] = url_wp(el["href"])
         if el.name == "img" and el.get("src"): el["src"] = img_wp(el["src"]); d.setdefault("max-width", "100%"); d.setdefault("height", "auto") if "aspect-ratio" not in d else None
         if d: poner(el, d)
