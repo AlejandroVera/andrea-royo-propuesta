@@ -1131,6 +1131,7 @@
             "button_size": "md",
             "button_width": "100",
             "submit_actions": [
+             "save-to-database",
              "email",
              "redirect"
             ],
