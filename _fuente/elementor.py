@@ -437,7 +437,8 @@ class Pagina:
         if len(p) >= 2: wg["settings"]["text_padding"] = box(round(lado(p[0])), round(lado(p[1])), round(lado(p[0])), round(lado(p[1])))
         bg = st.get("background", st.get("background-color", ""))
         if bg.startswith("#"): wg["settings"]["background_color"] = bg
-        if "transparent" in bg or estilo(a).get("border"):
+        brd = estilo(a).get("border", "").strip()
+        if "transparent" in bg or (brd and brd not in ("0", "0px", "none")):
             wg["settings"].update({"background_color": "rgba(0,0,0,0)", "border_border": "solid", "border_width": box(1, 1, 1, 1), "border_color": C["carbon"],
                                    "button_background_hover_color": C["carbon"], "hover_color": C["blanco"]})
         wg["settings"].update(margenes(estilo(a)))
