@@ -155,7 +155,7 @@ def preparar(html):
     for ol in s.select("ol.despues"):
         for i, li in enumerate(ol.find_all("li", recursive=False), 1):
             sp = s.new_tag("span", attrs={"class": "ar-num"}); sp.string = str(i); li.insert(0, sp)
-    for ul in s.select("ul.sellos"):
+    for ul in s.select("ul.sellos, .serv ul"):
         lis = ul.find_all("li", recursive=False)
         for li in lis[:-1]:
             sp = s.new_tag("span", attrs={"class": "ar-sep"}); sp.string = "·"; li.append(sp)
@@ -243,6 +243,7 @@ def limpiar(fragmento_tags, heredado):
                 else: hd["min-width"] = "0"
                 poner(h, hd)
         if el.name in ("p", "h1", "h2", "h3", "li"): d["overflow-wrap"] = "break-word"
+        if el.name in ("ul", "ol") and "none" in (d.get("list-style", "") + d.get("list-style-type", "")): d.setdefault("padding-left", "0"); d.setdefault("margin-left", "0")
         if el.name == "a" and el.get("href"): el["href"] = url_wp(el["href"])
         if el.name == "img" and el.get("src"): el["src"] = img_wp(el["src"]); d.setdefault("max-width", "100%"); d.setdefault("height", "auto") if "aspect-ratio" not in d else None
         if d: poner(el, d)

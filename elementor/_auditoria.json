@@ -2,7 +2,7 @@
  {
   "archivo": "andrea-royo.json",
   "secciones": 5,
-  "kb": 38.1,
+  "kb": 38.2,
   "problemas": [],
   "font_sizes_html": [
    "16px"
@@ -11,7 +11,7 @@
  {
   "archivo": "ansiedad-laboral-zaragoza.json",
   "secciones": 12,
-  "kb": 78.7,
+  "kb": 78.8,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -42,7 +42,7 @@
  {
   "archivo": "dependencia-emocional-zaragoza.json",
   "secciones": 11,
-  "kb": 72.8,
+  "kb": 73.0,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -53,7 +53,7 @@
  {
   "archivo": "elena-llopico.json",
   "secciones": 5,
-  "kb": 38.0,
+  "kb": 38.1,
   "problemas": [],
   "font_sizes_html": [
    "16px"
@@ -79,7 +79,7 @@
  {
   "archivo": "index.json",
   "secciones": 14,
-  "kb": 101.1,
+  "kb": 102.5,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -90,7 +90,7 @@
  {
   "archivo": "nerea-rascado.json",
   "secciones": 5,
-  "kb": 37.4,
+  "kb": 37.5,
   "problemas": [],
   "font_sizes_html": [
    "16px"
@@ -99,7 +99,7 @@
  {
   "archivo": "olga-torres.json",
   "secciones": 5,
-  "kb": 37.6,
+  "kb": 37.7,
   "problemas": [],
   "font_sizes_html": [
    "16px"
@@ -128,7 +128,7 @@
  {
   "archivo": "terapia-duelo-zaragoza.json",
   "secciones": 11,
-  "kb": 74.3,
+  "kb": 74.4,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -139,7 +139,7 @@
  {
   "archivo": "terapia-emdr-online.json",
   "secciones": 11,
-  "kb": 72.3,
+  "kb": 72.4,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -150,7 +150,7 @@
  {
   "archivo": "terapia-individual-online.json",
   "secciones": 10,
-  "kb": 70.8,
+  "kb": 70.9,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -161,7 +161,7 @@
  {
   "archivo": "terapia-individual-zaragoza.json",
   "secciones": 11,
-  "kb": 72.9,
+  "kb": 73.0,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -172,7 +172,7 @@
  {
   "archivo": "terapia-online.json",
   "secciones": 11,
-  "kb": 73.3,
+  "kb": 73.4,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -193,7 +193,7 @@
  {
   "archivo": "terapia-pareja-zaragoza.json",
   "secciones": 12,
-  "kb": 84.6,
+  "kb": 84.8,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -203,7 +203,7 @@
  {
   "archivo": "terapia-toc-online.json",
   "secciones": 12,
-  "kb": 87.2,
+  "kb": 87.4,
   "problemas": [],
   "font_sizes_html": [
    "16px",
