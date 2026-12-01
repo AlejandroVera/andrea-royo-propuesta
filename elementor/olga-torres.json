@@ -1281,7 +1281,7 @@
             ],
             "email_to": "psico.andrearoyo@gmail.com",
             "email_subject": "Nueva solicitud desde la web (olga-torres)",
-            "redirect_to": "/gracias/",
+            "redirect_to": "https://andrearoyopsicologia.com/gracias/",
             "custom_messages": "yes",
             "success_message": "Recibido. Te llamaremos en menos de 24 horas laborables.",
             "error_message": "No se ha podido enviar. Inténtalo de nuevo o llámanos al 614 151 736.",

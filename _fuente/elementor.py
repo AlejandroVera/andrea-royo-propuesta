@@ -139,7 +139,7 @@ def formulario(origen):
     s = {"form_name": f"Contacto · {origen}", "form_fields": campos, "input_size": "md", "show_labels": "yes", "mark_required": "",
          "button_text": "Quiero mi llamada gratuita", "button_size": "md", "button_width": "100",
          "submit_actions": ["save-to-database", "email", "redirect"], "email_to": "psico.andrearoyo@gmail.com",
-         "email_subject": f"Nueva solicitud desde la web ({origen})", "redirect_to": "/gracias/",
+         "email_subject": f"Nueva solicitud desde la web ({origen})", "redirect_to": "https://andrearoyopsicologia.com/gracias/",
          "custom_messages": "yes", "success_message": "Recibido. Te llamaremos en menos de 24 horas laborables.",
          "error_message": "No se ha podido enviar. Inténtalo de nuevo o llámanos al 614 151 736.",
          "required_field_message": "Este campo es obligatorio.", "invalid_message": "Revisa los datos del formulario e inténtalo de nuevo.",
