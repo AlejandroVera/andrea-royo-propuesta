@@ -11,7 +11,7 @@
  {
   "archivo": "ansiedad-laboral-zaragoza.json",
   "secciones": 12,
-  "kb": 78.8,
+  "kb": 78.9,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -42,7 +42,7 @@
  {
   "archivo": "dependencia-emocional-zaragoza.json",
   "secciones": 11,
-  "kb": 72.9,
+  "kb": 73.0,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -90,7 +90,7 @@
  {
   "archivo": "nerea-rascado.json",
   "secciones": 5,
-  "kb": 37.4,
+  "kb": 37.5,
   "problemas": [],
   "font_sizes_html": [
    "16px"
@@ -138,7 +138,7 @@
  {
   "archivo": "terapia-duelo-zaragoza.json",
   "secciones": 11,
-  "kb": 74.4,
+  "kb": 74.5,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -149,7 +149,7 @@
  {
   "archivo": "terapia-emdr-online.json",
   "secciones": 11,
-  "kb": 72.4,
+  "kb": 72.5,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -160,7 +160,7 @@
  {
   "archivo": "terapia-individual-online.json",
   "secciones": 10,
-  "kb": 70.9,
+  "kb": 71.0,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -171,7 +171,7 @@
  {
   "archivo": "terapia-individual-zaragoza.json",
   "secciones": 11,
-  "kb": 73.0,
+  "kb": 73.1,
   "problemas": [],
   "font_sizes_html": [
    "16px",
@@ -213,7 +213,7 @@
  {
   "archivo": "terapia-toc-online.json",
   "secciones": 12,
-  "kb": 87.4,
+  "kb": 87.5,
   "problemas": [],
   "font_sizes_html": [
    "16px",

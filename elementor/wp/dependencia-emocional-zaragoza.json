@@ -54,7 +54,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 52,
-      "_inline_size": 52
+      "_inline_size": 52,
+      "z_index": 2
      },
      "elements": [
       {
@@ -426,7 +427,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": 50
+      "_inline_size": 50,
+      "z_index": 2
      },
      "elements": [
       {
@@ -641,7 +643,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": 50
+      "_inline_size": 50,
+      "z_index": 2
      },
      "elements": [
       {
@@ -856,7 +859,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 55,
-      "_inline_size": 55
+      "_inline_size": 55,
+      "z_index": 2
      },
      "elements": [
       {
@@ -1156,7 +1160,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": 50
+      "_inline_size": 50,
+      "z_index": 2
      },
      "elements": [
       {
@@ -1392,7 +1397,8 @@
      "elType": "column",
      "settings": {
       "_column_size": 50,
-      "_inline_size": 50
+      "_inline_size": 50,
+      "z_index": 2
      },
      "elements": [
       {

@@ -415,7 +415,8 @@ class Pagina:
                 va = "top" if "start" in estilo(kids[0]).get("align-items", "") else "middle"
             if pares:
                 sizes = (52, 48) if "hero" in cl else (55, 45) if "banda" in cl else (50, 50)
-                self.secciones.append(seccion([self.col(pares[0], sizes[0]), self.col(pares[1], sizes[1])], bg, pad, css_id, va))
+                c0 = self.col(pares[0], sizes[0]); c0["settings"]["z_index"] = 2   # el texto por encima de la mancha de la foto
+                self.secciones.append(seccion([c0, self.col(pares[1], sizes[1])], bg, pad, css_id, va))
                 continue
             # columna única (bloques centrados, rejillas, prosa…)
             self.secciones.append(seccion([columna(self.widgets_lista(kids))], bg, pad, css_id))
