@@ -48,7 +48,7 @@
  {
   "archivo": "blog.json",
   "secciones": 4,
-  "kb": 22.2,
+  "kb": 22.3,
   "problemas": [],
   "font_sizes_html": [
    "12.5px",
@@ -97,7 +97,7 @@
  {
   "archivo": "equipo.json",
   "secciones": 4,
-  "kb": 28.5,
+  "kb": 28.6,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -144,7 +144,7 @@
  {
   "archivo": "nerea-rascado.json",
   "secciones": 5,
-  "kb": 39.8,
+  "kb": 39.9,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -230,7 +230,7 @@
  {
   "archivo": "terapia-emdr-online.json",
   "secciones": 11,
-  "kb": 76.9,
+  "kb": 77.0,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -252,7 +252,7 @@
  {
   "archivo": "terapia-individual-online.json",
   "secciones": 10,
-  "kb": 74.9,
+  "kb": 75.0,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -274,7 +274,7 @@
  {
   "archivo": "terapia-individual-zaragoza.json",
   "secciones": 11,
-  "kb": 77.7,
+  "kb": 77.8,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -319,7 +319,7 @@
  {
   "archivo": "terapia-para-la-ansiedad.json",
   "secciones": 3,
-  "kb": 32.9,
+  "kb": 33.0,
   "problemas": [],
   "font_sizes_html": [
    "14px",
@@ -332,7 +332,7 @@
  {
   "archivo": "terapia-pareja-zaragoza.json",
   "secciones": 12,
-  "kb": 89.9,
+  "kb": 90.0,
   "problemas": [],
   "font_sizes_html": [
    "12px",
@@ -355,7 +355,7 @@
  {
   "archivo": "terapia-toc-online.json",
   "secciones": 12,
-  "kb": 92.4,
+  "kb": 92.5,
   "problemas": [],
   "font_sizes_html": [
    "14.5px",

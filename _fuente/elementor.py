@@ -142,7 +142,7 @@ def formulario(origen):
          "email_subject": f"Nueva solicitud desde la web ({origen})", "redirect_to": "/gracias/",
          "custom_messages": "yes", "success_message": "Recibido. Te llamaremos en menos de 24 horas laborables.",
          "error_message": "No se ha podido enviar. Inténtalo de nuevo o llámanos al 614 151 736.",
-         "required_field_message": "Este campo es obligatorio.",
+         "required_field_message": "Este campo es obligatorio.", "invalid_message": "Revisa los datos del formulario e inténtalo de nuevo.",
          "label_color": C["carbon"], "field_text_color": C["carbon"], "field_background_color": C["blanco"], "field_border_color": C["linea"],
          "field_border_radius": {"unit": "px", "top": "14", "right": "14", "bottom": "14", "left": "14", "isLinked": True},
          "button_background_color": C["boton"], "button_text_color": C["carbon"], "button_background_hover_color": C["boton_h"],
