@@ -56,6 +56,14 @@
   "descripcion_seo": "Artículos de psicología del equipo de Andrea Royo Psicología: ansiedad, relaciones, pareja, duelo y bienestar emocional."
  },
  {
+  "plantilla": "servicios",
+  "tipo": "page",
+  "id": 663,
+  "slug": "servicios",
+  "titulo_seo": "Servicios de psicología en Zaragoza y online | Andrea Royo Psicología",
+  "descripcion_seo": "Terapia individual, de pareja, online, duelo, dependencia emocional, ansiedad laboral, EMDR y TOC. Psicólogas sanitarias en el Coso (Zaragoza) y online. Llamada gratuita."
+ },
+ {
   "plantilla": "gracias",
   "tipo": "page",
   "id": 1480,

@@ -35,6 +35,7 @@ MAPA = {
     "elena-llopico": ("page", 1176, "elena"),
     "nerea-rascado": ("page", 1187, "nerea"),
     "blog": ("page", 820, "blog"),
+    "servicios": ("page", 663, "servicios"),
     "gracias": ("page", 1480, "gracias"),
     "dependencia-emocional-zaragoza": ("page", 1846, "dependencia-emocional"),
     "terapia-toc-online": ("page", 1617, "toc"),

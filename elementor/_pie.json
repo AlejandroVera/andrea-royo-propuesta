@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "85b9c09",
+   "id": "393cbcd",
    "elType": "section",
    "settings": {
     "background_background": "classic",
@@ -45,7 +45,7 @@
    },
    "elements": [
     {
-     "id": "26edf1b",
+     "id": "42c927b",
      "elType": "column",
      "settings": {
       "_column_size": 100,
@@ -53,7 +53,7 @@
      },
      "elements": [
       {
-       "id": "394afbe",
+       "id": "31135de",
        "elType": "widget",
        "widgetType": "html",
        "settings": {
@@ -62,7 +62,7 @@
        "elements": []
       },
       {
-       "id": "2785579",
+       "id": "635956b",
        "elType": "widget",
        "widgetType": "html",
        "settings": {

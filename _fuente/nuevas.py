@@ -332,6 +332,48 @@ for k in ORDEN:
          [NEGOCIO,{"@type":"Person","name":p["nombre_largo"],"jobTitle":p["titulo"],"knowsAbout":p["ayuda"],"worksFor":{"@id":DOM+"/#centro"}}], cuerpo,
          active="Sobre mí" if k=="andrea" else "Equipo")
 
+# ---------- Servicios (índice) ----------
+SERV_DET = {
+ "terapia-individual-zaragoza.html": ("sofa", "Ansiedad, autoestima, trauma o una etapa difícil. Sesiones de 60 minutos en la consulta del Coso."),
+ "terapia-pareja-zaragoza.html": ("pareja", "Comunicación, celos, deseo o decidir si seguir. Sesiones de 75 minutos, presenciales u online."),
+ "terapia-online.html": ("portatil", "Individual o de pareja por videollamada, desde cualquier lugar de España."),
+ "terapia-individual-online.html": ("portatil", "El mismo proceso que en consulta, por videollamada y con horarios flexibles."),
+ "terapia-duelo-zaragoza.html": ("balanza", "Para atravesar una pérdida a tu ritmo: una muerte, una ruptura o un cambio de vida."),
+ "dependencia-emocional-zaragoza.html": ("encaje", "Para dejar de perderte en las relaciones y aprender a vincularte desde la seguridad."),
+ "ansiedad-laboral-zaragoza.html": ("agenda", "Cuando la cabeza sigue en el trabajo al acabar la jornada y el descanso no llega."),
+ "terapia-emdr-online.html": ("reloj", "Terapia EMDR online para trauma y heridas de apego, individual y de pareja."),
+ "terapia-toc-online.html": ("check", "Con Elena Llopico, psicóloga especializada en TOC. Sesiones por videollamada."),
+}
+tarjetas = "".join(f"""
+  <article class="serv">
+   <span class="ico-serv">{ico(SERV_DET[h][0])}</span><h3>{t}</h3>
+   <p>{SERV_DET[h][1]}</p>
+   <a class="btn linea" href="{h}">Ver {t[0].lower() + t[1:]}</a>
+  </article>""" for h, t, _ in SERVICIOS)
+servicios_body = f"""
+<section class="hero bg-crema decor">{PET_HERO}<div class="wrap">
+ <div>
+  <p class="migas"><a href="index.html">Inicio</a> · Servicios</p>
+  <p class="eyebrow">Terapia en Zaragoza y online</p>
+  <h1>Servicios de psicología en {subraya("Zaragoza")}<span class="p">.</span></h1>
+  <p class="lead" style="margin-top:28px">Terapia individual, de pareja y especializada, en la consulta del Coso o por videollamada. Si no sabes cuál es la tuya, te ayudamos a elegir en una llamada gratuita.</p>
+  {cta()}
+ </div>
+ {foto_hero(IMG['sillon'],"Sillón de la consulta de psicología en el Coso de Zaragoza","Consulta en el Coso","Zaragoza centro · también online","aspect-ratio:4/5;object-position:50% 50%")}
+</div></section>
+<section class="bg-crema rev" id="terapia"><div class="wrap">
+ <div class="centro"><p class="eyebrow">Todas las terapias</p><h2>¿Por dónde quieres empezar<span class="p">?</span></h2></div>
+ <div class="servicios tres">{tarjetas}
+ </div>
+</div></section>
+{banda("¿No sabes cuál es la tuya?", "No hace falta que lo tengas claro. Cuéntanos qué te pasa y te orientamos hacia la terapia y la psicóloga que mejor encajan contigo.")}
+{contacto("Te ayudamos a elegir", "Cuéntanos qué te pasa y, desde la coordinación del equipo, te orientamos hacia la terapia y la psicóloga que mejor encajan contigo.", "servicios")}
+"""
+page("servicios.html", "Servicios de psicología en Zaragoza y online | Andrea Royo Psicología",
+ "Terapia individual, de pareja, online, duelo, dependencia emocional, ansiedad laboral, EMDR y TOC. Psicólogas sanitarias en el Coso (Zaragoza) y online. Llamada gratuita.",
+ "/servicios/", [NEGOCIO, {"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":t,"url":DOM+"/"+h.replace(".html","/")} for i,(h,t,_) in enumerate(SERVICIOS)]}],
+ servicios_body)
+
 # ---------- Legales ----------
 def legal_html(f):
     h=(SRC/"legal"/f).read_text()

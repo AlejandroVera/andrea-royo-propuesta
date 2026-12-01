@@ -126,6 +126,16 @@
   ]
  },
  {
+  "archivo": "servicios.json",
+  "secciones": 5,
+  "kb": 45.6,
+  "problemas": [],
+  "font_sizes_html": [
+   "16px",
+   "24px"
+  ]
+ },
+ {
   "archivo": "terapia-duelo-zaragoza.json",
   "secciones": 11,
   "kb": 74.4,
