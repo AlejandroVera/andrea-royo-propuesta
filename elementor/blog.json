@@ -256,9 +256,221 @@
       {
        "id": "9c65393",
        "elType": "widget",
-       "widgetType": "html",
+       "widgetType": "posts",
        "settings": {
-        "html": "<style>@media(max-width:1024px) and (min-width:681px){.ar-g3{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:680px){.ar-g3{grid-template-columns:1fr!important}}</style><div class=\"ar-g3\" style=\"display:grid;grid-template-columns:repeat(3, 1fr);gap:24px;margin-top:0\">\n<a href=\"/terapia-para-la-ansiedad/\" style='color:inherit;background:#fff;border:1px solid #EBC9C3;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:10px;text-decoration:none;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;font-size:17px;line-height:1.65'><span style='font-size:12.5px;letter-spacing:0.16em;text-transform:uppercase;color:#ED5B4D;font-weight:600;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;line-height:1.65'>12 de marzo de 2026</span><h3 style='font-family:\"Playfair Display\", Georgia, serif;font-weight:600;color:#3A2F2C;letter-spacing:-0.01em;text-wrap:balance;font-size:clamp(21px, 2vw, 25px);line-height:1.25;overflow-wrap:break-word;min-width:0'>Terapia para la ansiedad</h3>\n<p style='max-width:60ch;text-wrap:pretty;overflow-wrap:break-word;font-size:15.5px;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:inherit;line-height:1.65'>Qué es la ansiedad, por qué aparece, qué la mantiene en el tiempo y cómo se trabaja en terapia, con un pequeño ejercicio para empezar a entenderla.</p>\n<span style='margin-top:auto;font-weight:600;border-bottom:1.5px solid #ED5B4D;align-self:flex-start;min-width:0;font-family:\"Figtree\", system-ui, sans-serif;color:inherit;font-size:17px;line-height:1.65'>Leer artículo →</span></a>\n</div>"
+        "_skin": "classic",
+        "posts_post_type": "post",
+        "posts_orderby": "post_date",
+        "posts_order": "desc",
+        "classic_columns": "3",
+        "classic_columns_tablet": "2",
+        "classic_columns_mobile": "1",
+        "classic_posts_per_page": 9,
+        "classic_thumbnail": "none",
+        "classic_show_title": "yes",
+        "classic_title_tag": "h3",
+        "classic_show_excerpt": "yes",
+        "classic_excerpt_length": 22,
+        "classic_meta_data": [
+         "date"
+        ],
+        "classic_show_read_more": "yes",
+        "classic_read_more_text": "Leer artículo",
+        "classic_column_gap": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "classic_row_gap": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "classic_box_border_width": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        },
+        "classic_box_border_radius": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "classic_box_padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "classic_content_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "classic_box_bg_color": "#FFFFFF",
+        "classic_box_border_color": "#EBC9C3",
+        "classic_title_color": "#3A2F2C",
+        "classic_title_spacing": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "classic_meta_color": "#ED5B4D",
+        "classic_meta_spacing": {
+         "unit": "px",
+         "size": 10,
+         "sizes": []
+        },
+        "classic_excerpt_color": "#5E514D",
+        "classic_excerpt_spacing": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "classic_read_more_color": "#3A2F2C",
+        "pagination_type": "numbers",
+        "pagination_numbers_shorten": "yes",
+        "pagination_align": "center",
+        "pagination_color": "#5E514D",
+        "pagination_active_color": "#ED5B4D",
+        "pagination_spacing": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "nothing_found_message": "Muy pronto publicaremos nuevos artículos.",
+        "custom_css": "selector .elementor-post__text{display:flex;flex-direction:column;height:100%}selector .elementor-post__meta-data{order:-1}selector .elementor-post__read-more{margin-top:auto;align-self:flex-start;border-bottom:1.5px solid #ED5B4D;padding-bottom:1px;text-decoration:none}selector .elementor-post__title a{color:#3A2F2C;text-decoration:none}selector .elementor-post{transition:transform .2s,box-shadow .2s}selector .elementor-post:hover{transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(58,47,44,.45)}selector .elementor-post__excerpt p{margin:0}",
+        "classic_title_typography_typography": "custom",
+        "classic_title_typography_font_family": "Playfair Display",
+        "classic_title_typography_font_size": {
+         "unit": "px",
+         "size": 25,
+         "sizes": []
+        },
+        "classic_title_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 23,
+         "sizes": []
+        },
+        "classic_title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 21,
+         "sizes": []
+        },
+        "classic_title_typography_font_weight": "600",
+        "classic_title_typography_line_height": {
+         "unit": "em",
+         "size": 1.25,
+         "sizes": []
+        },
+        "classic_title_typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.01,
+         "sizes": []
+        },
+        "classic_meta_typography_typography": "custom",
+        "classic_meta_typography_font_family": "Figtree",
+        "classic_meta_typography_font_size": {
+         "unit": "px",
+         "size": 12.5,
+         "sizes": []
+        },
+        "classic_meta_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 12.5,
+         "sizes": []
+        },
+        "classic_meta_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "classic_meta_typography_font_weight": "600",
+        "classic_meta_typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "classic_meta_typography_text_transform": "uppercase",
+        "classic_meta_typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.16,
+         "sizes": []
+        },
+        "classic_excerpt_typography_typography": "custom",
+        "classic_excerpt_typography_font_family": "Figtree",
+        "classic_excerpt_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "classic_excerpt_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "classic_excerpt_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15.5,
+         "sizes": []
+        },
+        "classic_excerpt_typography_font_weight": "400",
+        "classic_excerpt_typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "classic_read_more_typography_typography": "custom",
+        "classic_read_more_typography_font_family": "Figtree",
+        "classic_read_more_typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "classic_read_more_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "classic_read_more_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "classic_read_more_typography_font_weight": "600",
+        "classic_read_more_typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "pagination_typography_typography": "custom",
+        "pagination_typography_font_family": "Figtree",
+        "pagination_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "pagination_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "pagination_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "pagination_typography_font_weight": "500",
+        "pagination_typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        }
        },
        "elements": []
       }

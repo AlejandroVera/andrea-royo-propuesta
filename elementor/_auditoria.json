@@ -48,14 +48,11 @@
  {
   "archivo": "blog.json",
   "secciones": 4,
-  "kb": 22.4,
+  "kb": 25.5,
   "problemas": [],
   "font_sizes_html": [
-   "12.5px",
    "15.5px",
-   "17px",
-   "18px",
-   "clamp(21px, 2vw, 25px)"
+   "18px"
   ]
  },
  {

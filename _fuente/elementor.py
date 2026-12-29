@@ -153,6 +153,34 @@ def formulario(origen):
 
 def html_w(code): return w("html", {"html": code})
 
+def listado_entradas():
+    """Widget Entradas de Elementor Pro con el aspecto de las tarjetas del blog: muestra todas las entradas publicadas."""
+    def ty(pre, fam, d, t, m, peso, lh, extra=None):
+        r = {pre + "typography": "custom", pre + "font_family": fam, pre + "font_size": px(d), pre + "font_size_tablet": px(t),
+             pre + "font_size_mobile": px(m), pre + "font_weight": peso, pre + "line_height": {"unit": "em", "size": lh, "sizes": []}}
+        r.update(extra or {}); return r
+    cuatro = lambda v: {"unit": "px", "top": str(v), "right": str(v), "bottom": str(v), "left": str(v), "isLinked": True}
+    s = {"_skin": "classic", "posts_post_type": "post", "posts_orderby": "post_date", "posts_order": "desc",
+         "classic_columns": "3", "classic_columns_tablet": "2", "classic_columns_mobile": "1", "classic_posts_per_page": 9,
+         "classic_thumbnail": "none", "classic_show_title": "yes", "classic_title_tag": "h3", "classic_show_excerpt": "yes",
+         "classic_excerpt_length": 22, "classic_meta_data": ["date"], "classic_show_read_more": "yes", "classic_read_more_text": "Leer artículo",
+         "classic_column_gap": px(24), "classic_row_gap": px(24), "classic_box_border_width": px(1), "classic_box_border_radius": px(24),
+         "classic_box_padding": cuatro(30), "classic_content_padding": cuatro(0), "classic_box_bg_color": C["blanco"], "classic_box_border_color": C["linea"],
+         "classic_title_color": C["carbon"], "classic_title_spacing": px(12), "classic_meta_color": C["amapola"], "classic_meta_spacing": px(10),
+         "classic_excerpt_color": C["texto"], "classic_excerpt_spacing": px(18), "classic_read_more_color": C["carbon"],
+         "pagination_type": "numbers", "pagination_numbers_shorten": "yes", "pagination_align": "center", "pagination_color": C["texto"],
+         "pagination_active_color": C["amapola"], "pagination_spacing": px(36), "nothing_found_message": "Muy pronto publicaremos nuevos artículos.",
+         "custom_css": ("selector .elementor-post__text{display:flex;flex-direction:column;height:100%}selector .elementor-post__meta-data{order:-1}"
+                        "selector .elementor-post__read-more{margin-top:auto;align-self:flex-start;border-bottom:1.5px solid #ED5B4D;padding-bottom:1px;text-decoration:none}"
+                        "selector .elementor-post__title a{color:#3A2F2C;text-decoration:none}selector .elementor-post{transition:transform .2s,box-shadow .2s}"
+                        "selector .elementor-post:hover{transform:translateY(-3px);box-shadow:0 18px 40px -26px rgba(58,47,44,.45)}selector .elementor-post__excerpt p{margin:0}"),
+         **ty("classic_title_typography_", SERIF, 25, 23, 21, "600", 1.25, {"classic_title_typography_letter_spacing": {"unit": "em", "size": -0.01, "sizes": []}}),
+         **ty("classic_meta_typography_", SANS, 12.5, 12.5, 12, "600", 1.65, {"classic_meta_typography_text_transform": "uppercase",
+                                                                           "classic_meta_typography_letter_spacing": {"unit": "em", "size": 0.16, "sizes": []}}),
+         **ty("classic_excerpt_typography_", SANS, 16, 16, 15.5, "400", 1.65), **ty("classic_read_more_typography_", SANS, 15, 15, 15, "600", 1.4),
+         **ty("pagination_typography_", SANS, 16, 16, 16, "500", 1.4)}
+    return w("posts", s)
+
 # ---------------- estructura ----------------
 def columna(widgets, size=100, align=None):
     s = {"_column_size": size, "_inline_size": None if size == 100 else size}
@@ -500,6 +528,8 @@ class Pagina:
                 out.append(self.html([k])); continue
             if k.name in ("article", "div") and "prosa" in cl:
                 out += self.prosa(k); continue
+            if k.find("a", class_="post-card"):
+                out.append(listado_entradas()); continue   # el blog se rellena solo con las entradas publicadas
             out += self.widgets(k)
         return out
 
